@@ -1,6 +1,8 @@
 _This document is constantly in the works, content may be added, changed, or removed at will as we craft the best experience possible._
 # **Sidearms**
 ## **Orca Pistol - 14**
+![](https://github.com/BileGH/after-life-wiki/blob/main/Equipment/Sidearms/op14.png)
+
 Classification: Pistol
 
 Caliber: .45 ACP
@@ -89,6 +91,8 @@ Manufacturer: China
 
 Description: Based on the MP-443 design, it eliminates any flaws in the design and adapts a more potent 10mm caliber round. This is a favorite among criminals in the post-Russian space and homeland agencies.
 ## **Pochinkov’s Pistol**
+![](https://github.com/BileGH/after-life-wiki/blob/main/Equipment/Sidearms/Pochinkov.png)
+
 Classification: Pistol
 
 Caliber: 0.55 cal
