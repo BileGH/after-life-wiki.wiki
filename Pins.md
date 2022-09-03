@@ -341,4 +341,4 @@ Police - Blue Uniform with Blue Cap
 
 Military Police - Green Fatigues with Blue Helmets
 
-*difference between fatigues and SIU is like between BDU and ACU (googable)
+_*difference between fatigues and SIU is like between BDU and ACU (googable)_
