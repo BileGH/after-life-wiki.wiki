@@ -1,4 +1,3 @@
-# **Pins**
 _Interesting stuff that deserves mention but doesn’t fit with the format of History nor Details._
 ### **Disambiguation**
 
