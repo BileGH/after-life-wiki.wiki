@@ -1,4 +1,3 @@
-# **Details**
 _This document is constantly in the works, content may be added, changed, or removed at will as we craft the best experience possible._
 # **Governments**
 ## **Americas**
