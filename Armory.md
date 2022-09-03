@@ -52,6 +52,7 @@ Manufacturer: Loire Armaments Inc
 
 Description: The last 9mm sidearm still in production due to its excessive reliability and history. Mostly used in poorer communities.
 ## **Peligro .500**
+![](https://github.com/BileGH/after-life-wiki/blob/main/Equipment/Sidearms/Policia_.44.png)
 
 Classification: Revolver
 
