@@ -1,898 +1,854 @@
 _This document is constantly in the works, content may be added, changed, or removed at will as we craft the best experience possible._
+# Manufacturing 
+_Producing a product on a massive scale without mind or heart._
 
-[Manufacturing](https://docs.google.com/document/d/1u4XVlVxKgE7B5pS6CfneWpFyEjDNesq-ZdQ8ZecZnmw/edit#heading=h.mnpkk6nr9ar)
-
-[Finance & Legal](https://docs.google.com/document/d/1u4XVlVxKgE7B5pS6CfneWpFyEjDNesq-ZdQ8ZecZnmw/edit#heading=h.fjtxoygriic2)
-
-[Retailers](https://docs.google.com/document/d/1u4XVlVxKgE7B5pS6CfneWpFyEjDNesq-ZdQ8ZecZnmw/edit#heading=h.hcjykb10c54i)
-
-[War Profiteering](https://docs.google.com/document/d/1u4XVlVxKgE7B5pS6CfneWpFyEjDNesq-ZdQ8ZecZnmw/edit#heading=h.hzchgejz2ujv)
-
-[Weapon Manufacturing](https://docs.google.com/document/d/1u4XVlVxKgE7B5pS6CfneWpFyEjDNesq-ZdQ8ZecZnmw/edit#heading=h.58v6xhs6lz2v)
-
-[Engineering & Construction](https://docs.google.com/document/d/1u4XVlVxKgE7B5pS6CfneWpFyEjDNesq-ZdQ8ZecZnmw/edit#heading=h.voeoxdn4oraq)
-
-[Service](https://docs.google.com/document/d/1u4XVlVxKgE7B5pS6CfneWpFyEjDNesq-ZdQ8ZecZnmw/edit#heading=h.sasotqjy0v8f)
-
-[Food Industry](https://docs.google.com/document/d/1u4XVlVxKgE7B5pS6CfneWpFyEjDNesq-ZdQ8ZecZnmw/edit#heading=h.k7w7ao8pt7pj)
-
-[Production](https://docs.google.com/document/d/1u4XVlVxKgE7B5pS6CfneWpFyEjDNesq-ZdQ8ZecZnmw/edit#heading=h.x2efngkhprqh)
-
-[Transportation](https://docs.google.com/document/d/1u4XVlVxKgE7B5pS6CfneWpFyEjDNesq-ZdQ8ZecZnmw/edit#heading=h.ko5y4hccnrl3)
-
-[Media](https://docs.google.com/document/d/1u4XVlVxKgE7B5pS6CfneWpFyEjDNesq-ZdQ8ZecZnmw/edit#heading=h.1sypa1xcjxkl)
-
-[Research](https://docs.google.com/document/d/1u4XVlVxKgE7B5pS6CfneWpFyEjDNesq-ZdQ8ZecZnmw/edit#heading=h.m17zqa3mh1xc)
-
-[Artificial](https://docs.google.com/document/d/1u4XVlVxKgE7B5pS6CfneWpFyEjDNesq-ZdQ8ZecZnmw/edit#heading=h.h930wqdycqeq)
-
-[Organic](https://docs.google.com/document/d/1u4XVlVxKgE7B5pS6CfneWpFyEjDNesq-ZdQ8ZecZnmw/edit#heading=h.u2xqapqkq3l9)
-
-[Mixed](https://docs.google.com/document/d/1u4XVlVxKgE7B5pS6CfneWpFyEjDNesq-ZdQ8ZecZnmw/edit#heading=h.q6bgl3ytvlf7)
-
-##
-## Manufacturing 
-
-Producing a product on a massive scale without mind or heart.
-
-Godo Softworks (GODO)
-
-Freedom in complexity.
+## **Godo Softworks (GODO)**
+_Freedom in complexity._
 
 A multinational Japanese hardware and software producer, most of their machines are above complex and require extensive knowledge to operate. Tailor-made for complex systems such as nuclear reactors and spaceships.
-Obsydia (OBS)
+## **Obsydia (OBS)**
 
-A cutting edge.
+_A cutting edge._
 
 A multinational company founded in Lancaster, producing expensive, high-quality computers and cyberware, with a unique circuit design based around coated obsidian conductors.
 
-Asqui (ASQ)
+## **Asqui (ASQ)**
 
-Beeping as intended.
+_Beeping as intended._
 
 Based in Columbia, the producer of most home computers worldwide.
 
-Telemabyte Incorporated (TLB)
+## **Telemabyte Incorporated (TLB)**
 
-Your problems, our solutions.
+_Your problems, our solutions._
 
 The direct competitor of Asqui, producing cheaper, and at times more efficient hardware. Was based in China but later moved to Korea.
 
-A Tool Company (TOOL)
+## **A Tool Company (TOOL)**
 
-Tailor built for toughest conditions.
+_Tailor built for toughest conditions._
 
 A multinational heavy-duty tools and machinery producer based in Siberia.
 
-Gideon and Connor P-Tools (GCP)
+## **Gideon and Connor P-Tools (GCP)**
 
-Charge and construct.
+_Charge and construct._
 
 A company based in Chicago based on the production of Power tools, famous for rugged construction and versatile equipment
 
-Stillwater Manufacturing LLC (STLW)
+## **Stillwater Manufacturing LLC (STLW)**
 
-It’s foolish to rely on any singular thing.
+_It’s foolish to rely on any singular thing._
 
 A multinational major manufacturing company based in Oklahoma with factories worldwide.
 
-Estetisk Enterprise (EST)
+## **Estetisk Enterprise (EST)**
 
-Unique despite uniformity.
+_Unique despite uniformity._
 
 Swedish multinational conglomerate that designs and sells ready-to-assemble furniture, kitchen appliances, and home accessories, among other goods and home services.
 
-Recur Designs (RECU)
+## **Recur Designs (RECU)**
 
-Pen and paper are all a person needs.
+_Pen and paper are all a person needs._
 
 The multinational company behind most office supplies, such as pens, paper, and staplers. Based in Munich, Germany.
 
-Finance & Legal
+# **Finance & Legal**
 
-Those specializing in abusing the law to their profit.
+_Those specializing in abusing the law to their profit._
 
-The Ex Corporation (TEX)
+## **The Ex Corporation (TEX)**
 
-Ensuring the future on our backs.
+_Ensuring the future on our backs._
 
 The parent company of INEX, AMEX, and AGEX, based in Texas.
 
-Law & Right Firm (LRF)
+## **Law & Right Firm (LRF)**
 
-Insurance from the government.
+_Insurance from the government._
 
 Private lawyer firm founded in Mexico which later opened subdivisions around the globe.
 
-John & John Co. (JNJ)
+## **John & John Co. (JNJ)**
 
-We prefer the backdoor.
+_We prefer the backdoor._
 
 An accounting and law firm specializing in finding monetary loopholes.
 
-Howaitokarā Management Inc. (HWM)
+## **Howaitokarā Management Inc. (HWM)**
 
-チャンスは自分で作るもの.
+_チャンスは自分で作るもの._
 
 A Japanese staffing firm, with a giant pool of employees in every specialization of white-collar work.
 
-Gomisute Insurance Firm (GIF)
+## **Gomisute Insurance Firm (GIF)**
 
-Beyond safe.
+_Beyond safe._
 
 The legal entity administered by the Izanami Family of the Yakuza. Basically a law enforcement agency that specializes in dealing outside the law.
 
-Mirror Looking Glass Inc. (MRLG)
+## **Mirror Looking Glass Inc. (MRLG)**
 
-Ensuring your best foot is always put forward.
+_Ensuring your best foot is always put forward._
 
 A multinational corporation specializing in modifying individuals' public history for a better image, at a cost.
 
-Dutch Leisure Collective (DLC)
+## **Dutch Leisure Collective (DLC)**
 
-Your leisure is guaranteed.
+_Your leisure is guaranteed._
 
 DLC is the international entity responsible for most legal casinos, cabarets, love hotels, and other establishments of that nature.
 
-Enter Pharma Corporation (EPC)
+### **Enter Pharma Corporation (EPC)**
 
-Make the good times last.
+_Make the good times last._
 
 A subdivision of DLC focused on production and sale of recreational drugs such as  cannabis, cocaine, mephedrone and others.
 
-Enter Pharma Quality Control Division (EPQA)
+#### **Enter Pharma Quality Control Division (EPQA)**
 
-Ensuring quality of all markets.
+_Ensuring quality of all markets._
 
 An EPC sponsored, Orca staffed, drug enforcement division that goes after any unauthorized drug manufacturers and retailers.
 
-United Banking Corporation (UBC)
+## **United Banking Corporation (UBC)**
 
-Uniting the world at least under one parameter.
+_Uniting the world at least under one parameter._
 
 The corporation is based in Japan and is responsible for creating the Kachi currency and upkeep of it. Has over a hundred local central banks to coordinate the price and amount of Kachi in circulation.
 
-Work Dividend Conglomerate (WDC)
+## **Work Dividend Conglomerate (WDC)**
 
-From those who have to those who need it.
+_From those who have to those who need._
 
 Not so much a corporation but a French governmental organization that has divisions in all socialist countries, allowing for easy storage and access to your finances wherever you are.
 
-Retailers
+# **Retailers**
 
-Those that specialize more in selling than making.
+_Those that specialize more in selling than making._
 
-Heckless Worldwide (HEC)
+## **Heckless Worldwide (HEC)**
 
-Wares for all.
+_Wares for all._
 
 A network of convenience stores across Africa started as an experiment and grew into a profitable venture, which later spread across the World, even the Balkans.
 
-Undecks Deliveries Group (UNDX)
+## **Undecks Deliveries Group (UNDX)**
 
-From the doorstep to your heart.
+_From the doorstep to your heart._
 
 A multinational German shipping company with an online storefront.
 
-Internaux Inc. (INT)
+## **Internaux Inc. (INT)**
 
-All you need in one place.
+_All you need in one place._
 
 A Japanese multinational retailer, with millions of hypermarkets worldwide.
 
-Blue Bag Inc. (YLB)
+## **Blue Bag Inc. (YLB)**
 
-Every mouth fed, every whim satisfied.
+_Every mouth fed, every whim satisfied._
 
 Originally an American retailer, mostly based in the West, now with headquarters based in Sacramento, CA. Formerly known as the Yellow Bag. Has shops in a multitude of countries such as Australia and France.
 
-Luxe Apparater Inc. (APR)
+## **Luxe Apparater Inc. (APR)**
 
-Praktisch, Zouverléisseg, Probéiert a Getest.
+_Praktisch, Zouverléisseg, Probéiert a Getest._
 
 A Dutchland multinational appliances retailer.
 
-Corporação Comercial Interplanetária (CCI)
+## **Corporação Comercial Interplanetária (CCI)**
 
-Commerce among the stars.
+_Commerce among the stars._
 
 A trading company founded in Iberia specializing in interplanetary trade.
 
-##
-## War Profiteering
 
-Businesses that rely and profit off war and chaos.
+# **War Profiteering**
 
-Orca Contractors (ORC)
+_Businesses that rely and profit off war and chaos._
 
-Service, Convenience, Protection.
+## **Orca Contractors (ORC)**
+
+_Service, Convenience, Protection._
 
 Responsible for making most of the government weaponry and supplementing its armed forces. weapons excel in all areas, but require skillful and time-consuming maintenance, and are difficult to use untrained. Was initially a Private Military Contractor but after accumulating enough wealth they began manufacturing proprietary equipment and vehicles and made the transition to a weapon and vehicle manufacturer in the late 2050s. They still offer pristine mercenaries worldwide, but the equipment manufacturing is primary.
 
-Negotiators
+### **Negotiators**
 
-You’ll hear us coming.
+_You’ll hear us coming._
 
 A team of top agents that gets dispatched as a last effort.
 
-Inconsistency Normalization Department
+### **Inconsistency Normalization Department**
 
-Order in chaos.
+_Order in chaos._
 
 An investigation and research division.
 
-Billing Department Task Force
+### **Billing Department Task Force**
 
 Prime Capitalism tailored department for collecting annual service payments from those malcompliant.
 
-Law & Order Division
+### **Law & Order Division**
 
-Order through obedience.
+_Order through obedience._
 
-The policing division, employed by the FEZES for national law enforcement.
+The policing division, employed by the FEZES and others for national law enforcement.
 
-National Police Conglomerate
+### **National Police Conglomerate**
 
-Tranquility through reason.
+_Tranquility through reason._
 
 A subdivision contracted as the de facto national police in Japan.
 
-Advanced Weapons, Tools & Tactics
+### **Advanced Weapons, Tools & Tactics**
 
-Tailor built for ending any scenario.
+_Tailor built for ending any scenario._
 
 While not exclusive to Orca, they too employ a paramilitary policing division for dangerous situations.
 
-Perseus Group (PRG)
+## **Perseus Group (PRG)**
 
-We stand firm and bite hard.
+_We stand firm and bite hard._
 
 A managerial front and investment fund for Greek mythology named security firms.
 
-Prometheus Private Security Firm (PPS)
+### **Prometheus Private Security Firm (PPS)**
 
-Burning the flaws in your security.
+_Burning the flaws in your security._
 
 A multinational private security firm based in Russia for the paranoid individuals or simply private asset protection.
 
-Poseidon Maritime Security Firm (PMS)
+### **Poseidon Maritime Security Firm (PMS)**
 
-Sinking your risk level.
+_Sinking your risk level._
 
 Child company of PPS, it is a multinational private maritime security company specializing in pre-emptive threat neutralization and danger deterrence.
 
-Zeus Aerial Security Firm (ZAS)
+### **Zeus Aerial Security Firm (ZAS)**
 
-Clear skies, clear future.
+_Clear skies, clear future._
 
 A multinational radar and air defense research and development contractor.
 
-##
-## Delta Tech & Security Consulting (DTNS)
+## **Delta Tech & Security Consulting (DTNS)**
 
-Building and protecting our path into the future.
+_Building and protecting our path into the future._
 
-The private military and research corporation originating in France, now headquartered in the People’s Western Republic, is a direct competitor of [Orca Contractors](https://docs.google.com/document/d/1u4XVlVxKgE7B5pS6CfneWpFyEjDNesq-ZdQ8ZecZnmw/edit#heading=h.rcgic1nlhpg2).
+The private military and research corporation originating in France, now headquartered in the People’s Western Republic, is a direct competitor of Orca Contractors
 
-North African Investment Endowment (NAIE)
+## **North African Investment Endowment (NAIE)**
 
-“Truth is the first victim of war.”
+_“Truth is the first victim of war.”_
 
 A front managerial corporation for NMF Private Military Companies.
 
-Little Red Men Group (LRMG)
+### **Little Red Men Group (LRMG)**
 
-Polite people.
+_Polite people._
 
 Pre-dating the NAIE and NMF by around a decade, it was a multinational private military company based in Australia.
 
-Soldats Internationaux (SI)
+### **Soldats Internationaux (SI)**
 
-Par la douleur et la misère.
+_Par la douleur et la misère._
 
 A multinational private military company based in France.
 
-Grund zur Ehre (GZE)
+### **Grund zur Ehre (GZE)**
 
-No money will defeat a noble cause.
+_No money will defeat a noble cause._
 
 A multinational private military company based in Germany.
 
-Army of the Rising Sun (NTNG)
+### **Army of the Rising Sun (NTNG)**
 
-War is eternal, be prepared or be crushed.
+_War is eternal, be prepared or be crushed._
 
 A multinational private military company based in Japan.
 
-Comandante del Diavolo Consulting (CDD)
+### **Comandante del Diavolo Consulting (CDD)**
 
-Kill em all, let journalists sort them out.
+_Kill em all, let journalists sort them out._
 
 A controversial private military company based in Italy.
 
-Sunsabiches Incorporated (SOB)
+### **Sunsabiches Incorporated (SOB)**
 
-“It is well that war is so terrible, or we should grow too fond of it.”
+_“It is well that war is so terrible, or we should grow too fond of it.”_
 
 A contentious Free American Republic private military company.
 
-Amadeus Group (AMAG)
+### **Amadeus Group (AMAG)**
 
-Symphony of Security.
+_Symphony of Security._
 
 An Austrian private military company specializing in offshore protection.
 
-Red Night Group (RNG)
+### **Red Night Group (RNG)**
 
-Your last night.
+_Your last night._
 
 A now state incorporated private military company, previously based in the Siberian Union, now acting as the state special operations division.
 
-Ehrenwerte Schweizergarde (ESG)
+### **Ehrenwerte Schweizergarde (ESG)**
 
-Serving blessed by honor.
+_Serving blessed by honor._
 
 A Swiss private military company, used mostly for ceremonial purposes.
 
-Ozugo Incorporated (OZU)
+## **Ozugo Incorporated (OZU)**
 
-Neutralizing the threat of combat.
+_Neutralizing the threat of combat._
 
 A leading corporation in mechatronics, artificial intelligence, and weapons, famous for the creation of the Arachnid Indirect Fire Platform.
 
-Sternspur International (STS)
+## **Sternspur International (STS)**
 
-Stars are inhospitable and so are we.
+_Stars are inhospitable and so are we._
 
 The armaments development auxiliary corporation is owned by Sternbrucke. Founded immediately as the Mars Revolution began.
 
-Rapid Boarding & Landing Incursion Party
+### **Rapid Boarding & Landing Incursion Party**
 
-For Your Safety We Fight.
+_For Your Safety We Fight._
 
 Nicknamed Blip, it is a heavily armored division of Orca personnel equipped with HDIA sets and utilizing CTE Boarding Vessels. Employed for subjugation of Mars.
 
-Kazmez Corp. (KAZ)
+## **Kazmez Corp. (KAZ)**
 
-Peace through force.
+_Peace through force._
 
 A multinational military vehicle and equipment producer based in Vladivostok.
 
-Weapon Manufacturing
+# **Weapon Manufacturing**
 
-Self explanatory.
+_Self explanatory._
 
-Cannae Firearms (CAN)
+## **Cannae Firearms (CAN)**
 
-Red hot American steel going at the speed of sound.
+_Red hot American steel going at the speed of sound._
 
 Make cheap firearms, commonly including high calibers and easy maintenance, with few moving parts.
 
-Grim Arms (GRM)
+## **Grim Arms (GRM)**
 
-No room for chance.
+_No room for chance._
 
 Major overkill weapons producers such as artillery, rocket launchers, and missiles. Based in United Bosporus.
 
-Staten Weapons (STT)
+## **Staten Weapons (STT)**
 
-Hardened, proven, trusted.
+_Hardened, proven, trusted._
 
 A multinational British firearms company. Known for making cheap weaponry, with easy maintenance and accurate fire.
 
-Radel Inc. (RAD)
+## **Radel Inc. (RAD)**
 
-Enforcing law since 2009.
+_Enforcing law since 2009._
 
 A multinational company focused on the making of products of peace and supplies for law enforcement around the world. Famous for patenting the SEPL design.
 
-Loire Armaments Inc. (LIF)
+## **Loire Armaments Inc. (LIF)**
 
-Modernizing combat since 2056.
+_Modernizing combat since 2056._
 
 A multinational French armaments manufacturer, founded by an Africa-European war veteran frustrated with low-quality weapons issued to them.
 
-Mikhail Zernov Inc. (MKZ)
+## **Mikhail Zernov Inc. (MKZ)**
 
-Versatile, practical, deadly.
+_Versatile, practical, deadly._
 
 A notorious weapon manufacturing corporation, composed mostly of CSTO designers and engineers, working closely with Chinese authorities. Based in Russia, or what’s left of it.
 
-Arma de Fuego Inc. (ADF)
+## **Arma de Fuego Inc. (ADF)**
 
-De Conquistadores a Emprendedores.
+_De Conquistadores a Emprendedores._
 
 A multinational Iberian gun manufacturing corporation founded in 1723 and is active to this day. Specializes in high accuracy, high damage, high recoil weapons.
 
-Hansacratic Feuerarme (HNS)
+## **Hansacratic Feuerarme (HNS)**
 
-Power through efficiency.
+_Power through efficiency._
 
 A multinational German company, based in Hamburg and the surrounding area. They make high-quality weaponry, with compact weaponry known for accurate fire and easily controlled recoil.
 
-Lancaster Sporting Arms (LSA)
+## **Lancaster Sporting Arms (LSA)**
 
-Handcrafted from handpicked materials to kill.
+_Handcrafted from handpicked materials to kill._
 
 A multinational company specialized in the production of high-class firearms, used by the upper classes and rich for hunting and home defense based in Connecticut. 
 
-Hokkaido Armaments Inc. (HKAR)
+## **Hokkaido Armaments Inc. (HKAR)**
 
-Honor and confidence.
+_Honor and confidence._
 
 A multinational Japanese firearm manufacturer, famous for reliability and accuracy.
 
-Buck & Co. (BUCK)
+## **Buck & Co. (BUCK)**
 
-Slugs, flechette and more.
+_Slugs, flechette and more._
 
 A multinational Canadian firearm manufacturer, focusing on shotgun designs and modifications.
 
-##
-## Engineering & Construction
+# **Engineering & Construction**
 
-Those that make blueprints real.
+_Those that make blueprints real._
 
-Foreman & Co (FNC)
+## **Foreman & Co (FNC)**
 
-Building and maintaining America since 1927.
+_Building and maintaining America since 1927._
 
 A multinational engineering company. Founded by Jack Foreman in Luckenbach, Texas.
 
-Foreman Co. (FMC)
+### **Foreman Co. (FMC)**
 
-From the lands to the people.
+_From the lands to the people._
 
 A multinational mining company, opened by Jack Foreman in 1936 as a second cashflow.
 
-Machining & Gas Enterprise (MGE)
+## **Machining & Gas Enterprise (MGE)**
 
-Water on tap and gas on time.
+_Water on tap and gas on time._
 
 A Khabarovsk Multinational plumbing and heating engineering corporation.
 
-Precision Engineering Co. (PENG)
+## **Precision Engineering Co. (PENG)**
 
-Down to a micrometer.
+_Down to a micrometer._
 
 A precision engineering and manufacturing corporation creating infrastructure and blueprints.
 
-Kōsha National Contracter (KNC)
+## **Kōsha National Contracter (KNC)**
 
-Building brick by brick.
+_Building brick by brick._
 
 An exclusively Japanese engineering and construction company, founded during the 2065 housing crisis.
 
-Paranoia Corporation (PRN)
+## **Paranoia Corporation (PRN)**
 
-Your safety is guaranteed.
+_Your safety is guaranteed._
 
 The company was founded in Japan after China began its Asian conquest. Specializes in prepper shelters, supplies, and other security means, such as cameras, biometric scanners, and laser grids.
 
-NiCoFe Mining Corporation (NCFM)
+## **NiCoFe Mining Corporation (NCFM)**
 
-Extract, exploit, expand.
+_Extract, exploit, expand._
 
 A multinational mining corporation founded in South Africa, later moving headquarters to Swahili.
 
-##
-## Service
+# **Service**
 
-Offering intangible services, more than physical products.
+_Offering intangible services, more than physical products._
 
-Healthcare & Harm Prevention Inc. (HHP)
+## **Healthcare & Harm Prevention Inc. (HHP)**
 
-Your life is in our hands.
+_Your life is in our hands._
 
 Private healthcare and private security firm based in California later spread worldwide, subsiding governmental healthcare in some countries such as the People’s Western Republic.
 
-National Healthcare Conglomerate
+## **National Healthcare Conglomerate**
 
-Wellfare, healthcare and aftercare.
+_Wellfare, healthcare and aftercare._
 
 Subdivision contracted as a national healthcare provider in Japan.
 
-Skip Industries (SKP)
+## **Skip Industries (SKP)**
 
-Time travel through anesthesia.
+_Time travel through anesthesia._
 
 A company based in Nevada specializes in induced comas for those who wish to "skip forward".
 
-Reformatory Bureau (REF)
+## **Reformatory Bureau (REF)**
 
-Making society right one by one.
+_Making society right one by one._
 
 A multinational company specializing in prison detention and reform. Was founded in Chicago, Illinois, but later spread around North America, taking over governmental correctional departments in some States.
 
-National Justice Department
+### **National Justice Department**
 
-Fair trial & swift justice.
+_Fair trial & swift justice._
 
 Subdivision contracted as the Department of Justice in Japan.
 
-Gēngzhèng Facilities
+### **Gēngzhèng Facilities**
 
-Ceasing faults and improving society.
+_Ceasing faults and improving society._
 
 Subdivision contacted for ‘reeducation’ and ‘naturalization’ of Chinese dissidents.
 
-Aftermath Liquidation LLC (AFTM)
+## **Aftermath Liquidation LLC (AFTM)**
 
-There’s no such thing as broken beyond repair.
+_There’s no such thing as broken beyond repair._
 
 Company founded in Kentucky, focused on exactly what the name implies, eliminating the aftermath of a disaster, be it man-made or a natural cataclysm.
 
-Tolleshaus Inc. (TLSH)
+## **Tolleshaus Inc. (TLSH)**
 
-Better than home with a German guarantee.
+_Better than home with a German guarantee._
 
 A child company of EmergOil, a multinational hotel chain.
 
-Xrime (XRM)
+## **Xrime (XRM)**
 
-Responsible for making viruses obsolete since 2043
+_Responsible for making viruses obsolete since 2043_
 
 A multinational computer antivirus software maker.
 
-Heidedesign Inc. (HEID)
+## **Heidedesign Inc. (HEID)**
 
-Make your lawn the best in the neighborhood.
+_Make your lawn the best in the neighborhood._
 
 A multinational interior and exterior decoration design corporation based in Cologne, Germany.
 
-Btec Provider Co. (BTEC)
+## **Btec Provider Co. (BTEC)**
 
-Bringing glory of old to your home.
+_Bringing glory of old to your home._
 
 The last active Internet Service Provider to work globally, based in Switzerland.
 
-Food Industry
+# **Food Industry**
 
-Making, preparing or distributing primarily food and other consumables.
+_Making, preparing or distributing primarily food and other consumables._
 
-Fine Dine Corporation (FID)
+## **Fine Dine Corporation (FID)**
 
-Just like mom’s.
+_Just like mom’s._
 
 A network of fast-food diners across the European continent, which later spread to Asia and America.
 
-Adult Syrup International (ASI)
+## **Adult Syrup International (ASI)**
 
-Grownups like syrup too.
+_Grownups like syrup too._
 
 A multinational brewery focused on strong drinks based in Canada.
 
-Skipper Seafood (SKF)
+## **Skipper Seafood (SKF)**
 
-Freshly caught, freshly delivered
+_Freshly caught, freshly delivered_
 
 Based in Scotland, but administered from Germany, they specialize in large-scale fishing in the North sea.
 
-Dave's Dairy Inc. (DVDA)
+## **Dave's Dairy Inc. (DVDA)**
 
-Mustache licking good.
+_Mustache licking good._
 
 A multinational producer of dairy products and exports them worldwide. Based in Canada.
 
-Jerrymeister Inc. (JRMS)
+## **Jerrymeister Inc. (JRMS)**
 
-Smooth out the jagged lines.
+_Smooth out the jagged lines._
 
 A multinational brewery based in Germany specializing in light alcohol.
 
-Highland Roads (HRD)
+## **Highland Roads (HRD)**
 
-Spring to cork.
+_Spring to cork._
 
 Administered by a Japanese trust fund, but based mainly in Scotland, they produce fine scotches, which then earn a place in every drinks cabinet and the more high-end bars top shelves.
 
-Food Division Inc. (FDDV)
+## **Food Division Inc. (FDDV)**
 
-Vegetables get in line!
+_Vegetables in a line!_
 
-A Nebraska instant food company specializing in military themes, such as exported IFPs.
+A Nebraska instant food company specializing in military themes, such as IFPs.
 
-Siberian Force Inc. (SIBS)
+## **Siberian Force Inc. (SIBS)**
 
-Slaughtered, processed, and packed with love.
+_Slaughtered, processed, and packed with love._
 
 A Siberian Republic foods company, specializing in meat products such as Vechina.
 
-Jumms (JMS)
+## **Jumms (JMS)**
 
-Serving yumms.
+_Serving yumms._
 
 A multinational German soft drink company that grew worldwide after the Africa European War.
 
-Über Süßigkeiten (UBSG)
+## **Über Süßigkeiten (UBSG)**
 
-Taste in quality.
+_Taste in quality._
 
 A multinational German sweets producer.
 
-Starshina Distillery (STRS)
+## **Starshina Distillery (STRS)**
 
-Respectfully casual.
+_Respectfully casual._
 
 A distillery in Novosibirsk, with clients around the globe, excelling in vodka and beer production.
 
-Waffle Corp. (WAFL)
+## **Waffle Corp. (WAFL)**
 
-Easy to make, easy to bake.
+_Easy to make, easy to bake._
 
 A Free American Republic sweets producer, previously based in Florida.
 
-##
-## Production
+# **Production**
 
-Creating products on a smaller scale with heart and mind.
+_Creating products on a smaller scale with heart and mind._
 
-Woodwork & Forestry Co. (WNF)
+## **Woodwork & Forestry Co. (WNF)**
 
-Taking good care of Earth since 1968.
+_Taking good care of Earth since 1968._
 
 Company based in Germany which specializes in forestry and all connected industries, most wooden products worldwide are made by them.
 
-Krinkov & Son (KNS)
+## **Krinkov & Son (KNS)**
 
-Play, destroy, repeat.
+_Play, destroy, repeat._
 
 A multinational toy production corporation based in Moscow, specializing in Masculine toys such as toy guns, soldier figures, and others.
 
-EmergOil (EMRG)
+## **EmergOil (EMRG)**
 
-Each voyage needs a light.
+_Each voyage needs a light._
 
 The leading company in oil acquisition, refining, and synthesis, founded in Iran.
 
-Daryl Hygiene Inc. (DAR)
+## **Daryl Hygiene Inc. (DAR)**
 
-It's clean only where no one litters.
+_It's clean only where no one litters._
 
 A multinational personal hygiene products producer based in Georgia.
 
-Herr Wilhelm’s Furniture Inc. (HWI)
+## **Herr Wilhelm’s Furniture Inc. (HWI)**
 
-Style, honor, and longevity.
+_Style, honor, and longevity._
 
 A multinational German royal furniture producer.
 
-Savon et Produits de Soin Inc. (SPS)
+## **Savon et Produits de Soin Inc. (SPS)**
 
-Caring for your skin since 2066.
+_Caring for your skin since 2066._
 
 A multinational beauty and hygienic products developer and producer in France.
 
-Jolie & June LLC (JOJU)
+## **Jolie & June LLC (JOJU)**
 
-Topline.
+_Topline._
 
 A multinational clothing and accessories manufacturer in France.
 
-Neft Gas Ind Inc. (NGII)
+## **Neft Gas Ind Inc. (NGII)**
 
-More, better, reliable.
+_More, better, reliable._
 
 A formerly Russian oil and gas acquisition, refining, and synthesizing corporation that is now headquartered in the Ural.
 
-Huileux Inc. (HUIL)
+## **Huileux Inc. (HUIL)**
 
-Inconsequential before, golden now.
+_Inconsequential before, golden now._
 
 A Canadian oil acquisition, refining, and synthesizing corporation.
 
-Transportation
+# **Transportation**
 
-Those that specialize in getting from point A to point B.
+_Those that specialize in getting from point A to point B._
 
-Naviportan (NAV)
+## **Naviportan (NAV)**
 
-Faring the sea since 2004
+_Faring the sea since 2004_
 
 The multinational shipping company used by most of the world, based in France.
 
-Jeong-Ho Transport (JHR)
+## **Jeong-Ho Transport (JHR)**
 
-Superb service, superb price.
+_Superb service, superb price._
 
 A multinational budget shipping company, relying on undercutting prices to compete with Naviportan. While products may take longer to arrive, or be a little worse for wear, it’s cheap.
 
-Cruise O’clock Inc. (CROC)
+## **Cruise O’clock Inc. (CROC)**
 
-Around the clock, around the world.
+_Around the clock, around the world._
 
 A child company of EmergOil, specializing in international cruises.
 
-Ariamatter Inc. (ARIM)
+## **Ariamatter Inc. (ARIM)**
 
-Traversing the sky since 2034.
+_Traversing the sky since 2034._
 
 A child company of EmergOil, an international airline.
 
-Heta Automotives (HETA)
+## **Heta Automotives (HETA)**
 
-Built with efficiency in mind.
+_Built with efficiency in mind._
 
 Auto concern focused on efficient and quiet vehicles, mostly coupes. Based in Connecticut, was slightly reformed after the Second American Civil War.
 
-Highwaymen Motor Company (HMC)
+## **Highwaymen Motor Company (HMC)**
 
-Classics reincarnated.
+_Classics reincarnated._
 
 A multinational auto concern focused on power and style, producing mostly trucks and muscle cars. Based in Dallas, Texas.
 
-Harrison & Co (HNCO)
+## **Harrison & Co (HNCO)**
 
-Built Harrison tough.
+_Built Harrison tough._
 
 Used to be a major shipping company in South Carolina, but later evolved into a truck design and later manufacturing company.
 
-Kama Automotive Group (KAM)
+## **Kama Automotive Group (KAM)**
 
-Drive through the mud with style.
+_Drive through the mud with style._
 
 A multinational automobile manufacturer based in Volgograd Confederation primarily focused on off-road vehicles.
 
-Zavod imeni Grigoriya Anatolivicha (ZiGA)
+## **Zavod imeni Grigoriya Anatolivicha (ZiGA)**
 
-Russian classics in a modern body.
+_Russian classics in a modern body._
 
 An automobile manufacturer based in Moscow, focusing on older, blocky designs with modern conveniences.
 
-Charleston General Manufacturing Inc. (CGM)
+## **Charleston General Manufacturing Inc. (CGM)**
 
-Reliability proved by years.
+_Reliability proved by years._
 
 An all-fields vehicle manufacturing corporation based in South Carolina, focusing on all vehicles apart from automobiles.
 
-##
-## Media
+# **Media**
 
-Offer only entertainment or propaganda.
+_Offer only entertainment or propaganda._
 
-Nikiya (NKY)
+## **Nikiya (NKY)**
 
-Terrifying what laughter can do.
+_Terrifying what laughter can do._
 
 An entertainment product giant, based in Japan. Most famous for "Nikiya 24/7" TV Channel and their Nikiu gaming console.
 
-Lonesome Digital (LONS)
+## **Lonesome Digital (LONS)**
 
-Never alone again.
+_Never alone again._
 
 A digital distribution center of movies, series, and other forms of digital entertainment. Based in Wyoming.
 
-Nouvelles sur l'heure (NOUV)
+## **Nouvelles sur l'heure (NOUV)**
 
-News on the hour, every day, every night.
+_News on the hour, every day, every night._
 
 An independent French news broadcasting channel focused on worldwide events with worldwide audiences.
 
-Local Stories Worldwide (LOKA)
+## **Local Stories Worldwide (LOKA)**
 
-Helping all by helping the few.
+_Helping all by helping the few._
 
 A German news network based around the globe, focusing on the problems of the few.
 
-Lumoize Media (LUM)
+## **Lumoize Media (LUM)**
 
-Cooperation in dialogue.
+_Cooperation in dialogue._
 
 A now-bankrupt social media platform went broke after the Blight and later refounded into DOU.
 
-W Inc. (DOU)
+## **W Inc. (DOU)**
 
-Uniting the opposites.
+_Uniting the opposites._
 
 The top social media company since Blight, the last company to keep some of the client's privacy and anonymity. Has servers and offices around the world.
 
-The Network (NETW)
+## **The Network (NETW)**
 
-Freedom through anonymity.
+_Freedom through anonymity._
 
 The nonprofit organization that is responsible for The Network social media app, which is commonly used by criminals and other illegal syndicates as it is the last truly secure media.
 
-Heresoft LLC. (HRS)
+## **Heresoft LLC. (HRS)**
 
-Beyond imagination.
+_Beyond imagination._
 
 The biggest video game publisher in the world, founded in New York in 2001. Survived the Blight, Africa - European War, Last Ice Event, and the Second American Civil War. Notorious for poor diversity and high prices.
 
-Vintage 307 Group (VINT)
+## **Vintage 307 Group (VINT)**
 
-Vanity in Vintage.
+_Vanity in Vintage._
 
 The last consistent and unbiased video game magazine on the market with a niche, but loyal following.
 
-##
-## Research
+# **Research**
 
-Contributing with science and research.
+_Contributing with science and research._
 
-##
 ## Artificial
 
-Research of non organic materials.
+_Research of non organic materials._
 
-Sternbrücke Inc. (STR)
+### **Sternbrücke Inc. (STR)**
 
-Limited only by imagination.
+_Limited only by imagination._
 
 A space travel and colony company,  responsible for many martian colonies and 6 satellites. Absorbed ICM after the Second American Civil War and became a monopoly on space travel, until the founding of COVE.
 
-Amex Dynamics (AMEX)
+### **Amex Dynamics (AMEX)**
 
-Strong is not enough.
+_Strong is not enough._
 
 A research company specializing in exoskeletons and implants. Based in South Africa.
 
-Covelo Universal Inc. (COVE)
+### **Covelo Universal Inc. (COVE)**
 
-Ad Astra per Aspera.
+_Ad Astra per Aspera._
 
 Space travel company based in Covelo, California. Funded by the Government as a counter to the German Sternbrücke. Assists Martian Colonies via trade and arms sales.
 
-##
-## Organic
+## **Organic**
 
-Research of organic, living materials.
+_Research of organic, living materials._
 
-Afterlife Industries (AI)
+### **Afterlife Industries (AI)**
 
-Life beyond.
+_Life beyond._
 
 The leading multinational corporation in the field of bionics, robotics, synthetics, and artificial intelligence.
 
-GeneTrasen Inc. (GEN)
+### **GeneTrasen Inc. (GEN)**
 
-The leader in all things genetic.
+_The leader in all things genetic._
 
 A company that specialized in genetics and cloning. Went bankrupt after the Last Ice Event.
 
-Beneficial Virus Foundation (BVF)
+### **Beneficial Virus Foundation (BVF)**
 
-Minus on minus equals plus.
+_Minus on minus equals plus._
 
 Based in Portland, Oregon, it's a company focused on producing viruses beneficial to humans, such as "Cancer Killer", a virus that does exactly what it's called.
 
-Hornet Group LLC. (HRNT)
+### **Hornet Group LLC. (HRNT)**
 
-Brighten the bitter end.
+_Brighten the bitter end._
 
 A German biological research corporation, specializing in vaccines, antidotes, and other beneficial chemical concoctions.
 
-Brighten Pharmaceutical Corporation (BRG)
+### **Brighten Pharmaceutical Corporation (BRG)**
 
-Cessante causa, cessat effectus.
+_Cessante causa, cessat effectus._
 
 A multinational pharmaceutical company founded by Matteo Brighten in Austria before the assimilation.
 
-Eden's Botanics Development (EDEN)
+### **Eden's Botanics Development (EDEN)**
 
-All colors of the rainbow.
+_All colors of the rainbow._
 
 The most popular green product supplier in North America, producing, refining, and shipping anything growable, some plants were results of advanced genetics, done in-house. Based in San Francisco, California.
 
-Agrifex Botanics (AGEX)
+### **Agrifex Botanics (AGEX)**
 
-Growing the Future.
+_Growing the Future._
 
 A Botanics research initiative based in Mexico City.
 
-##
-## Mixed
+## **Mixed**
 
-##
-## General research.
+_General research._
 
-Inex Research (INEX)
+### **Inex Research (INEX)**
 
-That’s cool, I guess.
+_That’s cool, I guess._
 
 A controversial research center responsible for the now-defunct General Purpose Robots. Based in California.
 
-Eigengrau Research Group (EING)
+### **Eigengrau Research Group (EING)**
 
-No area left gray.
+_No area left gray._
 
 A German research corporation.
