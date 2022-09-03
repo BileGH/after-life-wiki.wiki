@@ -2,8 +2,11 @@ _This document is constantly in the works, content may be added, changed, or rem
 # **Sidearms**
 ## **Orca Pistol - 14**
 Classification: Pistol
+
 Caliber: .45 ACP
+
 Manufacturer: Orca Contractors
+
 Description: The OP-14 is a legendary firearm wielded by Orca Agents and other government operatives, known worldwide for its stopping power, fast rate of fire, and versatility.
 ## **Orca Pistol - 73**
 Classification: Pistol
