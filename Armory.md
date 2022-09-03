@@ -57,6 +57,8 @@ Manufacturer: Cannae Firearms Limited
 
 Description: Great for scooping brains and severing limbs. Able to pierce concrete and steel for a bloody surprise.
 ## **.22 Prickler**
+![](https://github.com/BileGH/after-life-wiki/blob/main/Equipment/Sidearms/22_Prickler.png?raw=true)
+
 Classification: Pistol
 
 Caliber: .22 LR
