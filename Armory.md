@@ -9,7 +9,10 @@ Manufacturer: Orca Contractors
 
 Description: The OP-14 is a legendary firearm wielded by Orca Agents and other government operatives, known worldwide for its stopping power, fast rate of fire, and versatility.
 ## **Orca Pistol - 73**
+![](https://github.com/BileGH/after-life-wiki/blob/main/Equipment/Sidearms/Orca_-_73.png)
+
 Classification: Pistol
+
 
 Caliber: 8mm Subsonic
 
@@ -17,6 +20,8 @@ Manufacturer: Orca Contractors
 
 Description: A fairly compact semi-automatic pistol with an integrated suppressor, best suited for urban surroundings with ample surrounding noise, producing 50 dB of noise by its own merit.
 ## **.38 Compi**
+![](https://github.com/BileGH/after-life-wiki/blob/main/Equipment/Sidearms/38_Compi.png)
+
 Classification: Revolver
 
 Caliber: .38 Special
@@ -25,6 +30,8 @@ Manufacturer: Staten Weaponry
 
 Description: A compact revolver popular with criminals, and found in the hands of vagrants and the lesser members of gangs. Popularly modified to fire 410 shotgun shells.
 ## **Pistol Enduraume 21**
+![](https://github.com/BileGH/after-life-wiki/blob/main/Equipment/Sidearms/Enduraume_21.png)
+
 Classification: Pistol
 
 Caliber: 10mm
@@ -33,6 +40,8 @@ Manufacturer: Hansacratic Feuerarme
 
 Description: Standard issue for police officers, suits, and those who care about their safety, the most common pistol across the whole of N.A.U. Its durability and stopping power made it the weapon of choice for the Free American Republic Marine Corp.
 ## **Allier 9**
+![](https://github.com/BileGH/after-life-wiki/blob/main/Equipment/Sidearms/Allier_9.png)
+
 Classification: Pistol
 
 Caliber: 9mm
@@ -41,6 +50,7 @@ Manufacturer: Loire Armaments Inc
 
 Description: The last 9mm sidearm still in production due to its excessive reliability and history. Mostly used in poorer communities.
 ## **Peligro .500**
+
 Classification: Revolver
 
 Caliber: .500 ADF
@@ -49,6 +59,8 @@ Manufacturer:  Arma de Fuego
 
 Description: Power without question, authority without asking. The sidearm of choice for powerful people, those who need not efficiency, but style and authority.
 ## **Patton .50**
+![](https://github.com/BileGH/after-life-wiki/blob/main/Equipment/Sidearms/Patton_50.png)
+
 Classification: Pistol
 
 Caliber: 50 cal
@@ -67,6 +79,8 @@ Manufacturer: Staten Weaponry
 
 Description: Compact, stylish, and mostly harmless. Affordable and fits in your jean pocket easily.
 ## **Type 121**
+![](https://github.com/BileGH/after-life-wiki/blob/main/Equipment/Sidearms/Type_121.png)
+
 Classification: Pistol
 
 Caliber: 10mm
