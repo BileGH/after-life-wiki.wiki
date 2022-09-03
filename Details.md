@@ -66,9 +66,9 @@ Following in the footsteps of Scotland and fed up with the war they began resist
 #### **The British Empire**
 Hoping to bring the Kingdom to its former peak, they go to any lengths to retake the Isles, including Ireland, sponsoring the Loyalist Insurgencies there. Internationally hated, yet unyielding.
 ## **Asia**
-#### **Nationalist Republic of China**
+### **Nationalist Republic of China**
 Totalitarian hive of a country. Is at a phony war with Australia. Chips all citizens and kills those with revolutionary views. Has most of Asia as puppets, slowly replacing their citizens with Chinese.
-###$ **Chennai India**
+#### **Chennai India**
 Previously simply India, it became a puppet state of China.
 #### **Mongolian Region**
 Conquered by China and subjugated by their own government, it’s a puppet state of China.
