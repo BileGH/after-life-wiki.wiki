@@ -254,6 +254,9 @@ Ever since Florida gained the status Nex, they grew more and more prominent, gro
 ## **British Royal Army**
 _Rule Britannia._
 A British Isles paramilitary extremist terrorist group fighting on behalf of the British Empire.
+## **将来のランナー**
+_Round and round we go._
+A Japanese anarchist racing organization infamous for their way of life and their elusivity.
 # **Agencies**
 ## **Law Enforcement**
 ### **Policía Ibérica**
