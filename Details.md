@@ -181,18 +181,23 @@ Part of IPSEINO, more aimed at the economic prosperity of its members. Consists 
 A tense economic alliance comprised of Albania, Bosnia and Herzegovina, Bulgaria, Croatia, Kosovo, Montenegro, North Macedonia, Romania, Serbia, and Slovenia.
 ### **United Socialist-Communist International**
 _“What we need is a steady build with a healthy history”._
+
 Founded by France, it's a collective of all Socialist and Communist countries worldwide. Consists of, but is not limited to France, People’s Western Republic, South Africa, Mexicana, Socialist Oceanic Union, and British Socialist State.
 #### **Sovet**
 _From those with excess to those who require._
+
 A multinational extra-governmental organization with jurisdiction in the USCI, deciding where extra budget and supplies should go and how to be used.
 ### **Continente Neutro**
 _Independence locally, independence globally._
+
 Founded by Iberia, it's a collective of all neutral countries worldwide. Consists of, but is not limited to Iberia, Noble Martial Federation, Columbia, United Alaskan States, Canada, Republic of Chad, Novosibirsk, and Pomor State.
 ## **Blight Preparedness Society**
 _Preparing for disaster, today._
+
 A group of scientists, generals, leaders, and common people around the globe, doing all in their power to not be as affected by another Blight.
 ## **North American Union**
 _“A day might come when our great nation will reunite under a single banner”_
+
 A supervisory entity above all four countries that fought in the Second American Civil War. Consists of seven uninfluenced diplomats of each country; Columbia, Free Economic Zone of the Eastern Seaboard, Free American Republic, and People’s Western Republic. 
 ## **Sovereign Eurasian Constituents**
 _To Persist Unity, To Remember History._
