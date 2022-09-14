@@ -6,7 +6,7 @@ _This document is constantly in the works, content may be added, changed, or rem
 After the Last Ice Event many new territories became much more hospitable, it became the new frontier, with many investors making a fortune with new housing developments and newly founded cities.
 #### **North American Union**
 A treaty organization aimed at preserving the young nations born of the horrible conflict from each-other.
-Free Economic Zone of the Eastern Seaboard
+#### **Free Economic Zone of the Eastern Seaboard**
 The north-east part of NAU unified into a Prime Capitalist heaven.
 #### **Free American Republic**
 The southern part of NAU, proud and loud.
@@ -56,8 +56,7 @@ It is a capitalist breeding ground and heaven, which doesn't dive too deep into 
 ### **Republic of Turkia**
 Barely hospitable as the average temperature is rarely below 30, it has adapted with time and remains a tourist hotspot.
 ### **The British Isles**
-Corporate Territories of Southwest Britain
-
+#### **Corporate Territories of Southwest Britain**
 Barely legitimate, questionably legal and aggressively expansionist, it is the epicenter of capitalism in the Isles.
 #### **Republic of Ireland**
 Finally reunited with the North after decades of separations, it now has to deal with Loyalist insurgency uprisings, otherwise being a fairly steady nation.
