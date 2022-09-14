@@ -209,6 +209,12 @@ _Tailor built for ending any scenario._
 
 While not exclusive to Orca, they too employ a paramilitary policing division for dangerous situations.
 
+### **Orca Contracting Association (OCA)**
+
+_Fast friendly service without judgement._
+
+A bounty hunting agency created by ORC to outsource some of their dirtier work.
+
 ## **Perseus Group (PRG)**
 
 _We stand firm and bite hard._
