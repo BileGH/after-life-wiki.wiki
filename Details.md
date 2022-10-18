@@ -184,7 +184,8 @@ _“What we need is a steady build with a healthy history”._
 
 Founded by France, it's a collective of all Socialist and Communist countries worldwide. Consists of, but is not limited to France, People’s Western Republic, South Africa, Mexicana, Socialist Oceanic Union, and British Socialist State.
 #### **Sovet**
-_From those with excess to those who require._
+The budget control and anti-corruption agency of the USCI.
+
 #### **Work Dividend Conglomerate**
 
 _From those who have to those who need._
