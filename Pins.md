@@ -260,6 +260,15 @@ The squads are mostly made up of ex-military and ex-police, but on rare occasion
 
 An operating system by Godo Softworks.
 
+### **Universal Damage Types:**
+Accelerant
+
+Biological
+
+Chemical
+
+Neurological
+
 ## **Military**
 
 ### **ALSTAT**
