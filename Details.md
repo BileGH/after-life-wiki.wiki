@@ -185,6 +185,11 @@ _“What we need is a steady build with a healthy history”._
 Founded by France, it's a collective of all Socialist and Communist countries worldwide. Consists of, but is not limited to France, People’s Western Republic, South Africa, Mexicana, Socialist Oceanic Union, and British Socialist State.
 #### **Sovet**
 _From those with excess to those who require._
+#### **Work Dividend Conglomerate**
+
+_From those who have to those who need._
+
+Not so much a corporation but a French governmental organization that has divisions in all socialist countries, allowing for easy storage and access to your finances wherever you are.
 
 A multinational extra-governmental organization with jurisdiction in the USCI, deciding where extra budget and supplies should go and how to be used.
 ### **Continente Neutro**
@@ -209,12 +214,18 @@ A collection of Norway, Sweden, Finland, Denmark, and later Pomor in a mutually 
 A mutual defense and economic alliance between Lithuania, Latvia, Estonia and Russia.
 ## **North European Coop**
 A treaty organization between the USL and BC.
+## **Zone de Collaboration Économique**
+
+_Unis par l'histoire_
+
+An economic assistance block consisting of France, Scotland and Ireland.
+
 ## **World Trade Organization**
 _Persistence, perseverance, patronage._
 
 Regimes crumble, relations sour, wars fought, but one thing is persistent - the economy. Persisting through two apocalyptic events and a world war, it remains an integral part of civilization and even with a divide of lasting socialism and capitalism, trade persists between the two.
 ## **African Peacekeeping Zone**
-A contract between the Congo Federation, Swahili, South Africa, Republic of Chad and the Guinea Economic Zone in a policing contract with DTNS and ORCA.
+A contract between the Congo Federation, Swahili, South Africa, Republic of Chad and the Guinea Economic Zone in a policing contract with DTNS and ORC.
 # **Organizations**
 ## **International Colonization Mission**
 _Stars in our hands._
