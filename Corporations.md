@@ -48,6 +48,12 @@ _Unique despite uniformity._
 
 Swedish multinational conglomerate that designs and sells ready-to-assemble furniture, kitchen appliances, and home accessories, among other goods and home services.
 
+## **Magna LLC. (MGNA)**
+
+_If there’s a light, there’s a way._
+
+A multinational electronics manufacturer and distributor, producing light bulbs, batteries, coffee machines and other similar products.
+
 ## **Recur Designs (RECU)**
 
 _Pen and paper are all a person needs._
@@ -118,11 +124,11 @@ _Uniting the world at least under one parameter._
 
 The corporation is based in Japan and is responsible for creating the Kachi currency and upkeep of it. Has over a hundred local central banks to coordinate the price and amount of Kachi in circulation.
 
-## **Work Dividend Conglomerate (WDC)**
+## **Nuctuc International (NUCT)**
 
-_From those who have to those who need._
+_The mundanity of change._
 
-Not so much a corporation but a French governmental organization that has divisions in all socialist countries, allowing for easy storage and access to your finances wherever you are.
+Was a multinational household electronics manufacturer that specialized in miniature electronics production, such as an electric stove that used the excess heat for house heating or power generation. Went effectively bankrupt after the Blight and now remains for purposes of offering maintenance for still manufacturing devices of their production and as a rights leasing for their schematics.
 
 # **Retailers**
 
@@ -636,6 +642,12 @@ A multinational beauty and hygienic products developer and producer in France.
 _Topline._
 
 A multinational clothing and accessories manufacturer in France.
+
+## **Flann Inc. (FLAN)**
+
+_Utility in futility_
+
+A Brazilian clothing brand famous for utilitarian features and the practicality of their clothes.
 
 ## **Neft Gas Ind Inc. (NGII)**
 
