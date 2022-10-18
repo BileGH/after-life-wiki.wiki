@@ -40,6 +40,10 @@ _My fellow Americans, the Treaty of Denver attended by all four state's represen
 Rejecting the principles of Marx, Lenin, Trotsky, Mao, and other existing communist practices, builds on the core phrase of "From each according to his ability, to each according to his needs". Currently practiced in most USC countries and even outside.
 ##### **Tampico Act**
 Any country within the USCI can at the flick of the pen govermentalize any corporation or their assets within their borders.
+#### **Jointism**
+Communism reimagined from the ground-up. A belief that all should act as one, a society, ignoring social status, traits or preferences, working towards a shared goal and sharing most goods and land.
+##### **Early Jointism**
+A modified version of Jointism, that involves a monetary system and a Georgist Land Tax.
 #### **Prime Capitalism**
 A branch of Anarcho-Capitalism, developing around the 2030s, with belief that governments should be limited to a judicial body, only passing laws and putting jurisdiction in place, while the market fills the demand for civilization necessities such as utilities, law enforcement, and health care.
 ##### **Annual Service Fee**
