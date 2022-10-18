@@ -449,6 +449,8 @@ Description: CUR is a slick, optical camo equipment set used by Delta Operatives
 Description: Proprietary Hokkaido Armaments set of lenses used for pairing with their firearms to utilize the targeting system feature. It's recommended to wear both for better distance calculations, but one will suffice in a pickle.
 ## **Short Range Electromagnetic Brute Pick**
 Description: The REACT Pick is specifically designed for locks, programmed to open in an event of a Blight (to prevent inaccessibility) having a directional field of operation producing electromagnetic conditions that of a Blight.
+## **HippoCapsule**
+A sealing pod that is loaded with BRNS, healing any exterior and interior tissue damage of the occupant. 
 # **Consumables**
 ## **Ballistic Inoculation**
 Classification: Injection
