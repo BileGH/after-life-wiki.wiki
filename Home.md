@@ -7,7 +7,8 @@ After Life is an immersive setting developed solely to be an interconnected mult
 Our Goal with After Life is to make it as in-depth and flexible as possible to allow for limitless possibilities for both us as creators and you as enjoyers. We intent on making a plethora of media using After Life as the tie-in for all of it.
 
 With After Life, we're taking the approach of "Every Choice Canon", meaning that there is no definitive canon, there are branches.
-
+***
+###### _If you wish to contribute, please first get acquainted with the [Wiki Rules](https://github.com/BileGH/after-life-wiki/wiki/Wiki-Rules)_
 ## Documents:
 
 [Armory](https://github.com/BileGH/after-life-wiki/wiki/Armory) - Contains the weapons and devices.  
