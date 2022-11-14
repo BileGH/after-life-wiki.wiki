@@ -1,4 +1,4 @@
-**Official Documents:  **
+**Official Documents:**  
 [Armory](https://github.com/BileGH/after-life-wiki/wiki/Armory)  
 [Corporations](https://github.com/BileGH/after-life-wiki/wiki/Corporations)  
 [Details](https://github.com/BileGH/after-life-wiki/wiki/Details)  
