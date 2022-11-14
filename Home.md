@@ -1,3 +1,20 @@
-This is the official After Life Universe Wiki.
+###### _After Life is a work of fiction. Unless otherwise indicated, all the names, characters, businesses, places, events and incidents in this book are either the product of the author’s imagination or used in a fictitious manner. Any resemblance to actual persons, living or dead, or actual events is purely coincidental._
+
+## Welcome to the Official After Life Universe Wiki.
+
+After Life is an immersive setting developed solely to be an interconnected multiverse with endless possibilities for media such as games, books, series or films.
+
+Our Goal with After Life is to make it as in-depth and flexible as possible to allow for limitless possibilities for both us as creators and you as enjoyers. We intent on making a plethora of media using After Life as the tie-in for all of it.
+
+With After Life, we're taking the approach of "Every Choice Canon", meaning that there is no definitive canon, there are branches.
+
+## Documents:
+
+[Armory](https://github.com/BileGH/after-life-wiki/wiki/Armory) - Contains the weapons and devices.  
+[Corporations](https://github.com/BileGH/after-life-wiki/wiki/Corporations) - Contains all notable corporations.  
+[Details](https://github.com/BileGH/after-life-wiki/wiki/Details) - Contains information about organizations and governments.  
+[History](https://github.com/BileGH/after-life-wiki/wiki/History) - Details world events.  
+[Pins](https://github.com/BileGH/after-life-wiki/wiki/Pins) - Contains miscellaneous information that doesn't fit in other documents.  
+[Tale Hub](https://github.com/BileGH/after-life-wiki/wiki/Tale-Hub) - Lists tales written within After Life.
 
 _Help the project by making new or improving made pages._
