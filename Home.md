@@ -1,4 +1,4 @@
-###### _After Life is a work of fiction. Unless otherwise indicated, all the names, characters, businesses, places, events and incidents in this book are either the product of the author’s imagination or used in a fictitious manner. Any resemblance to actual persons, living or dead, or actual events is purely coincidental._
+###### _After Life is a work of fiction. Unless otherwise indicated, all the names, characters, businesses, places, events and incidents in this article are either the product of the author’s imagination or used in a fictitious manner. Any resemblance to actual persons, living or dead, or actual events is purely coincidental._
 
 ## Welcome to the Official After Life Universe Wiki.
 
