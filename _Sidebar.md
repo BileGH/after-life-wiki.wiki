@@ -5,3 +5,8 @@
 [History](https://github.com/BileGH/after-life-wiki/wiki/History)  
 [Pins](https://github.com/BileGH/after-life-wiki/wiki/Pins)  
 [Tale Hub](https://github.com/BileGH/after-life-wiki/wiki/Tale-Hub)
+
+**Explanative Documents:**  
+[Wiki Rules](https://github.com/BileGH/after-life-wiki/wiki/Wiki-Rules)
+
+**Fan Fiction:**  
