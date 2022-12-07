@@ -71,7 +71,7 @@ After having recovered after the blaze, the Gibson Canal plan was put into motio
 ### **Middle East Devastation**
 During the retreat of the Republic of Chad forces through the Middle East, a chain of dirty bombs went off at key logistical points such as highways, airports, ports, and tunnels. The yield of each bomb was incorrectly calculated, giving them more power than necessary, devastating the region, and making it completely inhospitable for the next fifty thousand years. 30% of RoC and 50% of European - American forces succumbed to the effects of the bombings.
 ### **Breakdown of Italy**
-After the Africa-European war ended, in 2053, nationwide poverty and political infighting lead to anarchy, digressing the country to the stone age.
+After the Africa-European war ended, in 2053, nationwide poverty and political infighting lead to anarchy, digressing the country to the stone age. Slovenia took the opportunity to reclaim Trieste.
 #### **Restoration of Italy**
 As Continente Neutro started becoming a World Power, and anarchy still ringing rampant in Italy, a Joint World Conference took place in 2055, allowing CN to enter troops into Italy to restore order with one guarantee, that it would allow the Italian people to pick their new leader and which faction they would side with. In the Spring of 2060 CN entered troops into Italy and did as promised. Unsurprisingly Italians voted for a Pro-CN candidate and Italy soon joined the alliance.
 ### **Treaty of Fada**
