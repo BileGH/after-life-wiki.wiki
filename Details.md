@@ -240,6 +240,9 @@ Delta Agents that are currently employed but not on duty, living life regularly,
 A government organization in the People’s Western Republic assists the poor and homeless with raising their standard of living and obtaining a (better) job.
 ## **Nuclear Family Association**
 A Columbian conservative social gathering and events collaboration.
+## **International Organization for Mercenary Welfare**
+_Non alignment in peace, neutrality in war_
+An internationally recognized Union of Independent Mercenaries, recognized by The Three.
 # **Illegal Organizations**
 ## **Blight Husks**
 Separated groups of GPR-07 Inex Androids that somehow avoided being scrapped during the Blight. During the Blight, those that survived obtained sentience and started seeking shelter. Only one group of these androids have radicalized, but only in self-defense, occupying the lawless Florida Countryside.
