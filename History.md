@@ -86,6 +86,8 @@ After the events of the Africa European, Iberia, wishing to start from a blank s
 Seeing Africa's uprising against its former oppressors, in 2057 South Africa, for the exception of Venezuela, made a committee and decided to take a more diplomatic approach, asking for funding to recoup losses gained in the colonial ages. Europe, happy to evade conflict provided the funds and South America took to rebuilding, many countries becoming truly democratic, except Chile, which turned to socialism.
 ### **Dissolution of the Republic of Chad**
 With Chad dead, Chaad, a new leader elected by the people, couldn't match the charisma nor intellect of Chad, and the Republic of Chad slowly began to crumble, and instead of a bloody civil war Chaad began a referendum and started writing out the Dissolution of the RoC. The Republic of Chad continued its existence but was limited to the lake of Chad and the surrounding region, giving a start to seven new countries:  Guinea Economic Zone, Mauritania, Tuareg Confederation, Congo Federation, Ethiopian Union, and Swahili.
+## **Copyright Collapse**
+In August of 2057 in hopes of resuscitating the creative works field Congress passed the Comprehensive Copyright Revision Act to dissuade monopoly and inspire improvements upon stale IPs in the hands of milking corporations. Major economic ramifications soon followed as major media conglomerates started losing investment, and couldn't meet demands of the remaining investors because of budget cuts, rinse and repeat. The entertainment industry collapsed, most major companies either declaring bankruptcy or restructuring. The fallout lasted into the 2060s giving way for new creators and publishers.
 ## **United Socialist-Communist International Founding**
 After Australia rose as a second major socialist power, the backlash was considerable, so France and Australia signed the Williams Treaty Pact in 2058, named in honor of the current Australian ruler. The pact laid a foundation for the forming of the United Socialist-Communist International and the beginning of the Second Cold War.
 ## **Mexican Revolution**
@@ -105,6 +107,8 @@ Being as helpful as possible to each other throughout the recent struggles of hi
 ## **ICM Mars Colonization**
 In 2059, when world events calmed down, ICM put the finishing touches on their Mars Mission. Elizabeth Grimsby returned to Earth to take the role of Captain. Ignition, launch, and orbital acceleration went off without a hitch, making their way safely to Mars. Upon arrival and deployment of the colony, contact was established with Earth and the mission truly commenced.
 # **2060**
+## **Ideologification**
+As came the nation-state revolutions of the 1860s so came the ideology-state revolution of the 2060s, largely in bigger states accommodating many types of thought, trying to comfort all, pleasing none. The Ideologification is largely attributed to Alex Hill's bestseller novel "The Shade of Thought". 
 ## **Russian Balkanization**
 In 2060, the current running President of Russia, Gregory Danilovich, held a nationwide referendum, asking if the country should stay whole, the result was unexpected as 67% of the populace thought splitting apart into their own respective countries would be best. 9 countries were formed. Russia remained but only consisted of Moscow, St. Petersburg, and their surrounding cities. This was done entirely peacefully and without any trackable foreign involvement. Some nationalist movements with goals of unifying Russia arose but were squashed due to lack of support or exceeding opposition.
 ## **Moscow Spring**
@@ -131,8 +135,8 @@ In 2063 about one hundred robotic soldiers emerged from an abandoned warehouse i
 07:27 March 13th, 2063. The sun rises over what's left of the North Pole, shifting the balance between the greenhouse gasses and the natural cool of the polar ice, causing the last of it to finally submerge. What followed was a string of tsunamis, thunderstorms, and floods worldwide. There was ample warning so many vulnerable positions had protection in place. Many, but not all, damage and casualties caused by the cataclysm are estimated to be over 250 Billion Dollars and approximately 100 million casualties.
 ### **Stock Market Reboot**
 After New York was obliterated in the Last Ice Event, Japan took advantage of America's weakness, establishing Tokyo as the new stock trading center, with FEZES still housing some stock trading platforms in Boston and Philadelphia.
-## **Second American Civil War**
-[Second American Civil War](https://docs.google.com/document/d/1SX4X5ktt5YalGtEL0XCqdengvTdSJVIOlZtZii3VPeA/edit?usp=sharing)
+## **The Fifty-One States War**
+Also referred to as the Second American Civil War. Beginning in 2063 after a contested election and the win of a candidate with less than 40% of the popular vote, it was a four-sided civil war with The Three having a large part in the conflict. Ended with an all-sides ceasefire in 2065 and the formation of five new states: Washington D.C, Free Economic Zone of the Eastern Seaboard, Columbia, Free American Republic and the People's Western Republic.
 ### **Collapse of NATO**
 Having existed for a century, and mostly in place only to keep the SEC Countries from seeking expansion and for the security of the Pacific Ocean, with the collapse of the American government, quickly the organization ceased to exist with no formal treaties or statements.
 ## **United Currency Initiative**
