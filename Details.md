@@ -242,6 +242,7 @@ A government organization in the People’s Western Republic assists the poor an
 A Columbian conservative social gathering and events collaboration.
 ## **International Organization for Mercenary Welfare**
 _Non alignment in peace, neutrality in war_
+
 An internationally recognized Union of Independent Mercenaries, recognized by The Three.
 # **Illegal Organizations**
 ## **Blight Husks**
