@@ -278,15 +278,24 @@ _Those specializing in abusing the law to their profit._
  </tr>
 </table>
 
-# **Retailers**
+## **Retailers**
 
-_Those that specialize more in selling than making._
+_`Those that specialize more in selling than making`._
 
-## **Heckless Worldwide (HEC)**
+<table>
+ <tr>
+  <th colspan="2"><b>Heckless Worldwide (HEC)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Wares for all</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">A network of convenience stores across Africa started as an experiment and grew into a profitable venture, which later spread across the World, even the Balkans.
+</th>
+ </tr>
 
-_Wares for all._
 
-A network of convenience stores across Africa started as an experiment and grew into a profitable venture, which later spread across the World, even the Balkans.
 
 ## **Undecks Deliveries Group (UNDX)**
 
