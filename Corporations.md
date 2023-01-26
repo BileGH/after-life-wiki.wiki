@@ -319,23 +319,33 @@ _Those that specialize more in selling than making._
   <td width="700">A Japanese multinational retailer, with millions of hypermarkets worldwide.</td>
  </tr>
 </table>
-## **Internaux Inc. (INT)**
+ 
+<table>
+ <tr>
+  <th colspan="2"><b>Blue Bag Inc. (YLB)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Every mouth fed, every whim satisfied.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">Originally an American retailer, mostly based in the West, now with headquarters based in Sacramento, CA. Formerly known as the Yellow Bag. Has shops in a multitude of countries such as Australia and France.</td>
+ </tr>
+</table>
 
-_All you need in one place._
+<table>
+ <tr>
+  <th colspan="2"><b>Luxe Apparater Inc. (APR)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Praktisch, Zouverléisseg, Probéiert a Getest.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A Dutchland multinational appliances retailer.</td>
+ </tr>
+</table>
 
-A Japanese multinational retailer, with millions of hypermarkets worldwide.
-
-## **Blue Bag Inc. (YLB)**
-
-_Every mouth fed, every whim satisfied._
-
-Originally an American retailer, mostly based in the West, now with headquarters based in Sacramento, CA. Formerly known as the Yellow Bag. Has shops in a multitude of countries such as Australia and France.
-
-## **Luxe Apparater Inc. (APR)**
-
-_Praktisch, Zouverléisseg, Probéiert a Getest._
-
-A Dutchland multinational appliances retailer.
 
 ## **Corporação Comercial Interplanetária (CCI)**
 
