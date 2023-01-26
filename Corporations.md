@@ -359,22 +359,22 @@ _Those that specialize more in selling than making._
  </tr>
 </table>
 
-## **Corporação Comercial Interplanetária (CCI)**
-
-_Commerce among the stars._
-
-A trading company founded in Iberia specializing in interplanetary trade.
-
-
 # **War Profiteering**
 
 _Businesses that rely and profit off war and chaos._
-
-## **Orca Contractors (ORC)**
-
-_Service, Convenience, Protection._
-
-Responsible for making most of the government weaponry and supplementing its armed forces. weapons excel in all areas, but require skillful and time-consuming maintenance, and are difficult to use untrained. Was initially a Private Military Contractor but after accumulating enough wealth they began manufacturing proprietary equipment and vehicles and made the transition to a weapon and vehicle manufacturer in the late 2050s. They still offer pristine mercenaries worldwide, but the equipment manufacturing is primary.
+ 
+<table>
+ <tr>
+  <th colspan="2"><b>Orca Contractors (ORC)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Service, Convenience, Protection.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">Responsible for making most of the government weaponry and supplementing its armed forces. weapons excel in all areas, but require skillful and time-consuming maintenance, and are difficult to use untrained. Was initially a Private Military Contractor but after accumulating enough wealth they began manufacturing proprietary equipment and vehicles and made the transition to a weapon and vehicle manufacturer in the late 2050s. They still offer pristine mercenaries worldwide, but the equipment manufacturing is primary.</td>
+ </tr>
+</table>
 
 ### **Negotiators**
 
