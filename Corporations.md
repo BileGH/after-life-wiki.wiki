@@ -307,6 +307,18 @@ _Those that specialize more in selling than making._
  </tr>
 </table>
 
+<table>
+ <tr>
+  <th colspan="2"><b>Internaux Inc. (INT)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>All you need in one place.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A Japanese multinational retailer, with millions of hypermarkets worldwide.</td>
+ </tr>
+</table>
 ## **Internaux Inc. (INT)**
 
 _All you need in one place._
