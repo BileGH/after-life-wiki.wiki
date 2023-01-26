@@ -1,134 +1,282 @@
 _This document is constantly in the works, content may be added, changed, or removed at will as we craft the best experience possible._
 # Manufacturing 
 _Producing a product on a massive scale without mind or heart._
+<table>
+ <tr>
+  <th colspan="2"><b>Godo Softworks (GODO)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Freedom in complexity.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">A multinational Japanese hardware and software producer. Most of their machines are above complex and require extensive knowledge to operate. Tailor-made for complex systems such as nuclear reactors and spaceships.</th>
+ </tr>
+</table>
 
-## **Godo Softworks (GODO)**
-_Freedom in complexity._
+<table>
+ <tr>
+  <th colspan="2"><b>Obsydia (OBS)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>A cutting edge.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">A multinational company founded in Lancaster, producing expensive, high-quality computers and cyberware, with a unique circuit design based around coated obsidian conductors.</th>
+ </tr>
+</table>
 
-A multinational Japanese hardware and software producer, most of their machines are above complex and require extensive knowledge to operate. Tailor-made for complex systems such as nuclear reactors and spaceships.
-## **Obsydia (OBS)**
+<table>
+ <tr>
+  <th colspan="2"><b>Asqui (ASQ)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Beeping as intended.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">Based in Columbia, the producer of most home computers worldwide.</th>
+ </tr>
+</table>
 
-_A cutting edge._
+<table>
+ <tr>
+  <th colspan="2"><b>Telemabyte Incorporated (TLB)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Your problems, our solutions.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">The direct competitor of Asqui, producing cheaper, and at times more efficient hardware. Was based in China but later moved to Korea.</th>
+ </tr>
+</table>
 
-A multinational company founded in Lancaster, producing expensive, high-quality computers and cyberware, with a unique circuit design based around coated obsidian conductors.
+<table>
+ <tr>
+  <th colspan="2">A Tool Company (TOOL)<b></b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Tailor built for toughest conditions.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">A multinational heavy-duty tools and machinery producer based in Siberia.</th>
+ </tr>
+</table>
 
-## **Asqui (ASQ)**
+<table>
+ <tr>
+  <th colspan="2">Gideon and Connor P-Tools (GCP)<b></b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Charge and construct.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">A company based in Chicago based on the production of Power tools, famous for rugged construction and versatile equipment.</th>
+ </tr>
+</table>
 
-_Beeping as intended._
+<table>
+ <tr>
+  <th colspan="2"><b>Stillwater Manufacturing LLC (STLW)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>It’s foolish to rely on any singular thing.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">A multinational major manufacturing company based in Oklahoma with factories worldwide.</th>
+ </tr>
+</table>
 
-Based in Columbia, the producer of most home computers worldwide.
+<table>
+ <tr>
+  <th colspan="2"><b>Estetisk Enterprise (EST)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Unique despite uniformity.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">Swedish multinational conglomerate that designs and sells ready-to-assemble furniture, kitchen appliances, and home accessories, among other goods and home services.</th>
+ </tr>
+</table>
 
-## **Telemabyte Incorporated (TLB)**
+<table>
+ <tr>
+  <th colspan="2"><b>Magna LLC. (MGNA)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>If there’s a light, there’s a way.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">A multinational electronics manufacturer and distributor, producing light bulbs, batteries, coffee machines and other similar products.</th>
+ </tr>
+</table>
 
-_Your problems, our solutions._
-
-The direct competitor of Asqui, producing cheaper, and at times more efficient hardware. Was based in China but later moved to Korea.
-
-## **A Tool Company (TOOL)**
-
-_Tailor built for toughest conditions._
-
-A multinational heavy-duty tools and machinery producer based in Siberia.
-
-## **Gideon and Connor P-Tools (GCP)**
-
-_Charge and construct._
-
-A company based in Chicago based on the production of Power tools, famous for rugged construction and versatile equipment
-
-## **Stillwater Manufacturing LLC (STLW)**
-
-_It’s foolish to rely on any singular thing._
-
-A multinational major manufacturing company based in Oklahoma with factories worldwide.
-
-## **Estetisk Enterprise (EST)**
-
-_Unique despite uniformity._
-
-Swedish multinational conglomerate that designs and sells ready-to-assemble furniture, kitchen appliances, and home accessories, among other goods and home services.
-
-## **Magna LLC. (MGNA)**
-
-_If there’s a light, there’s a way._
-
-A multinational electronics manufacturer and distributor, producing light bulbs, batteries, coffee machines and other similar products.
-
-## **Recur Designs (RECU)**
-
-_Pen and paper are all a person needs._
-
-The multinational company behind most office supplies, such as pens, paper, and staplers. Based in Munich, Germany.
+<table>
+ <tr>
+  <th colspan="2">Recur Designs (RECU)<b></b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Pen and paper are all a person needs.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">The multinational company behind most office supplies, such as pens, paper, and staplers. Based in Munich, Germany.</th>
+ </tr>
+</table>
 
 # **Finance & Legal**
 
 _Those specializing in abusing the law to their profit._
 
-## **The Ex Corporation (TEX)**
+<table>
+ <tr>
+  <th colspan="2"><b>The Ex Corporation (TEX)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Ensuring the future on our backs.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">The parent company of INEX, AMEX, and AGEX, based in Texas.</th>
+ </tr>
+</table>
 
-_Ensuring the future on our backs._
+<table>
+ <tr>
+  <th colspan="2"><b>Law & Right Firm (LRF)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Insurance from the government.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">Private lawyer firm founded in Mexico which later opened subdivisions around the globe.</th>
+ </tr>
+</table>
 
-The parent company of INEX, AMEX, and AGEX, based in Texas.
+<table>
+ <tr>
+  <th colspan="2"><b>John & John Co. (JNJ)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>We prefer the backdoor.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">An accounting and law firm specializing in finding monetary loopholes.</th>
+ </tr>
+</table>
 
-## **Law & Right Firm (LRF)**
+<table>
+ <tr>
+  <th colspan="2"><b>Howaitokarā Management Inc. (HWM)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>チャンスは自分で作るもの.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">A Japanese staffing firm, with a giant pool of employees in every specialization of white-collar work.</th>
+ </tr>
+</table>
 
-_Insurance from the government._
+<table>
+ <tr>
+  <th colspan="2"><b>Gomisute Insurance Firm (GIF)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Beyond safe.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">The legal entity administered by the Izanami Family of the Yakuza. Basically a law enforcement agency that specializes in dealing outside the law.</th>
+ </tr>
+</table>
 
-Private lawyer firm founded in Mexico which later opened subdivisions around the globe.
+<table>
+ <tr>
+  <th colspan="2"><b>Mirror Looking Glass Inc. (MRLG)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Ensuring your best foot is always put forward.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">A multinational corporation specializing in modifying individuals' public history for a better image, at a cost.</th>
+ </tr>
+</table>
 
-## **John & John Co. (JNJ)**
+<table>
+ <tr>
+  <th colspan="2"><b>Dutch Leisure Collective (DLC)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Your leisure is guaranteed.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">DLC is the international entity responsible for most legal casinos, cabarets, love hotels, and other establishments of that nature.</th>
+ </tr>
+</table>
 
-_We prefer the backdoor._
+<table>
+ <tr>
+  <th colspan="2"><b></b>Enter Pharma Corporation (EPC)</th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Make the good times last.</i></th>
+ </tr>
+ <tr>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/EPC.png" width="50"></th>
+  <td width="700">A subdivision of DLC focused on production and sale of recreational drugs such as  cannabis, cocaine, mephedrone and others.</th>
+ </tr>
+</table>
 
-An accounting and law firm specializing in finding monetary loopholes.
+<table>
+ <tr>
+  <th colspan="2"><b>Enter Pharma Quality Control Division (EPQA)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Ensuring quality of all markets.</i></th>
+ </tr>
+ <tr>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/EPQA.png" width="50"></th>
+  <td width="700">An EPC sponsored, Orca staffed, drug enforcement division that goes after any unauthorized drug manufacturers and retailers.</th>
+ </tr>
+</table>
 
-## **Howaitokarā Management Inc. (HWM)**
+<table>
+ <tr>
+  <th colspan="2"><b>United Banking Corporation (UBC)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Uniting the world at least under one parameter.</i></th>
+ </tr>
+ <tr>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/UBC.png" width="50"></th>
+  <td width="700">The corporation is based in Japan and is responsible for creating the Kachi currency and upkeep of it. Has over a hundred local central banks to coordinate the price and amount of Kachi in circulation.</th>
+ </tr>
+</table>
 
-_チャンスは自分で作るもの._
-
-A Japanese staffing firm, with a giant pool of employees in every specialization of white-collar work.
-
-## **Gomisute Insurance Firm (GIF)**
-
-_Beyond safe._
-
-The legal entity administered by the Izanami Family of the Yakuza. Basically a law enforcement agency that specializes in dealing outside the law.
-
-## **Mirror Looking Glass Inc. (MRLG)**
-
-_Ensuring your best foot is always put forward._
-
-A multinational corporation specializing in modifying individuals' public history for a better image, at a cost.
-
-## **Dutch Leisure Collective (DLC)**
-
-_Your leisure is guaranteed._
-
-DLC is the international entity responsible for most legal casinos, cabarets, love hotels, and other establishments of that nature.
-
-### **Enter Pharma Corporation (EPC)**
-
-_Make the good times last._
-
-A subdivision of DLC focused on production and sale of recreational drugs such as  cannabis, cocaine, mephedrone and others.
-
-#### **Enter Pharma Quality Control Division (EPQA)**
-
-_Ensuring quality of all markets._
-
-An EPC sponsored, Orca staffed, drug enforcement division that goes after any unauthorized drug manufacturers and retailers.
-
-## **United Banking Corporation (UBC)**
-
-_Uniting the world at least under one parameter._
-
-The corporation is based in Japan and is responsible for creating the Kachi currency and upkeep of it. Has over a hundred local central banks to coordinate the price and amount of Kachi in circulation.
-
-## **Nuctuc International (NUCT)**
-
-_The mundanity of change._
-
-Was a multinational household electronics manufacturer that specialized in miniature electronics production, such as an electric stove that used the excess heat for house heating or power generation. Went effectively bankrupt after the Blight and now remains for purposes of offering maintenance for still manufacturing devices of their production and as a rights leasing for their schematics.
+<table>
+ <tr>
+  <th colspan="2"><b>Nuctuc International (NUCT)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>The mundanity of change.</i></th>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></th>
+  <td width="700">Was a multinational household electronics manufacturer that specialized in miniature electronics production, such as an electric stove that used the excess heat for house heating or power generation. Went effectively bankrupt after the Blight and now remains for purposes of offering maintenance for still manufacturing devices of their production and as a rights leasing for their schematics.</th>
+ </tr>
+</table>
 
 # **Retailers**
 
@@ -689,11 +837,20 @@ _Traversing the sky since 2034._
 
 A child company of EmergOil, an international airline.
 
-## **Heta Automotives (HETA)**
+<table>
+ <tr>
+  <th colspan="2"><b>Heta Automotive (HETA)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Built with efficiency in mind.</i></th>
+ </tr>
+ <tr>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/Heta.png" width="50"></th>
+  <td>Auto concern focused on efficient and quiet vehicles, mostly coupes.
 
-_Built with efficiency in mind._
-
-Auto concern focused on efficient and quiet vehicles, mostly coupes. Based in Connecticut, was slightly reformed after the Second American Civil War.
+Based in Connecticut, was slightly reformed after the Fifty-One States War.</th>
+ </tr>
+</table>
 
 ## **Highwaymen Motor Company (HMC)**
 
