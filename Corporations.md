@@ -282,7 +282,7 @@ _Those specializing in abusing the law to their profit._
 
 _Those that specialize more in selling than making._
 
-</table>
+<table>
  <tr>
   <th colspan="2"><b>Heckless Worldwide (HEC)</b></th>
  </tr>
@@ -294,7 +294,7 @@ _Those that specialize more in selling than making._
   <td width="700">A network of convenience stores across Africa started as an experiment and grew into a profitable venture, which later spread across the World, even the Balkans.</td>
 </table>
 
-</table>
+<table>
  <tr>
   <th colspan="2"><b>Undecks Deliveries Group (UNDX)</b></th>
  </tr>
