@@ -477,7 +477,7 @@ A multinational radar and air defense research and development contractor.
 
 <table>
  <tr>
-  <th colspan="2"><b></b></th>
+  <th colspan="2"><b>Delta Tech & Security Consulting (DTNS)</b></th>
  </tr>
  <tr>
   <td align="center" colspan="2"><i>Building and protecting our path into the future.</i></td>
