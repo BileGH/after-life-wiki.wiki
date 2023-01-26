@@ -346,6 +346,18 @@ _Those that specialize more in selling than making._
  </tr>
 </table>
 
+<table>
+ <tr>
+  <th colspan="2"><b>Corporação Comercial Interplanetária (CCI)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Commerce among the stars.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A trading company founded in Iberia specializing in interplanetary trade.</td>
+ </tr>
+</table>
 
 ## **Corporação Comercial Interplanetária (CCI)**
 
