@@ -440,11 +440,19 @@ _Clear skies, clear future._
 
 A multinational radar and air defense research and development contractor.
 
-## **Delta Tech & Security Consulting (DTNS)**
+<table>
+ <tr>
+  <th colspan="2"><b></b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Building and protecting our path into the future.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">The private military and research corporation originating in France, now headquartered in the People’s Western Republic, is a direct competitor of Orca Contractors</td>
+ </tr>
+</table>
 
-_Building and protecting our path into the future._
-
-The private military and research corporation originating in France, now headquartered in the People’s Western Republic, is a direct competitor of Orca Contractors
 
 ## **North African Investment Endowment (NAIE)**
 
@@ -506,11 +514,18 @@ _Serving blessed by honor._
 
 A Swiss private military company, used mostly for ceremonial purposes.
 
-## **Ozugo Incorporated (OZU)**
-
-_Neutralizing the threat of combat._
-
-A leading corporation in mechatronics, artificial intelligence, and weapons, famous for the creation of the Arachnid Indirect Fire Platform.
+<table>
+ <tr>
+  <th colspan="2"><b>Ozugo Incorporated (OZU)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Neutralizing the threat of combat.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A leading corporation in mechatronics, artificial intelligence, and weapons, famous for the creation of the Arachnid Indirect Fire Platform.</td>
+ </tr>
+</table>
 
 ## **Sternspur International (STS)**
 
@@ -524,11 +539,18 @@ _For Your Safety We Fight._
 
 Nicknamed Blip, it is a heavily armored division of Orca personnel equipped with HDIA sets and utilizing CTE Boarding Vessels. Employed for subjugation of Mars.
 
-## **Kazmez Corp. (KAZ)**
-
-_Peace through force._
-
-A multinational military vehicle and equipment producer based in Vladivostok.
+<table>
+ <tr>
+  <th colspan="2"><b>Kazmez Corp. (KAZ)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Peace through force.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational military vehicle and equipment producer based in Vladivostok.</td>
+ </tr>
+</table>
 
 # **Weapon Manufacturing**
 
