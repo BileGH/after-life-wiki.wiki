@@ -483,7 +483,7 @@ A multinational radar and air defense research and development contractor.
   <td align="center" colspan="2"><i>Building and protecting our path into the future.</i></td>
  </tr>
  <tr>
-  <td><img src="logo address" width="50"></td>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/Delta.png" width="50"></td>
   <td width="700">The private military and research corporation originating in France, now headquartered in the People’s Western Republic, is a direct competitor of Orca Contractors</td>
  </tr>
 </table>
