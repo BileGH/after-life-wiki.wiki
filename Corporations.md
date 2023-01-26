@@ -371,50 +371,85 @@ _Businesses that rely and profit off war and chaos._
   <td align="center" colspan="2"><i>Service, Convenience, Protection.</i></td>
  </tr>
  <tr>
-  <td><img src="logo address" width="50"></td>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/Orca.png" width="50"></td>
   <td width="700">Responsible for making most of the government weaponry and supplementing its armed forces. weapons excel in all areas, but require skillful and time-consuming maintenance, and are difficult to use untrained. Was initially a Private Military Contractor but after accumulating enough wealth they began manufacturing proprietary equipment and vehicles and made the transition to a weapon and vehicle manufacturer in the late 2050s. They still offer pristine mercenaries worldwide, but the equipment manufacturing is primary.</td>
  </tr>
 </table>
-
-### **Negotiators**
-
-_You’ll hear us coming._
-
-A team of top agents that gets dispatched as a last effort.
-
-### **Inconsistency Normalization Department**
-
-_Order in chaos._
-
-An investigation and research division.
-
-### **Billing Department Task Force**
-
-Prime Capitalism tailored department for collecting annual service payments from those malcompliant.
-
-### **Law & Order Division**
-
-_Order through obedience._
-
-The policing division, employed by the FEZES and others for national law enforcement.
-
-### **National Police Conglomerate**
-
-_Tranquility through reason._
-
-A subdivision contracted as the de facto national police in Japan.
-
-### **Advanced Weapons, Tools & Tactics**
-
-_Tailor built for ending any scenario._
-
-While not exclusive to Orca, they too employ a paramilitary policing division for dangerous situations.
-
-### **Orca Contracting Association (OCA)**
-
-_Fast friendly service without judgement._
-
-A bounty hunting agency created by ORC to outsource some of their dirtier work.
+<table>
+ <tr>
+  <th colspan="2"><b>Subdivisions & Subsidiaries</b></th>
+ </tr>
+ <tr>
+  <th colspan="2"><b>Negotiators</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>You'll hear us coming</i></td>
+ </tr>
+ <tr>
+  <td width="700">A team of top agents that gets dispatched as a last effort.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+ <tr>
+  <th colspan="2"><b>Inconsistency Normalization Department</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Order in chaos.</i></td>
+ </tr>
+ <tr>
+  <td width="700">An investigation and research division.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+ <tr>
+  <th colspan="2"><b>Billing Department Task Force</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i></i></td>
+ </tr>
+ <tr>
+  <td width="700">Prime Capitalism tailored department for collecting annual service payments from those malcompliant.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+ <tr>
+  <th colspan="2"><b>Law & Order Division</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Order through obedience.</i></td>
+ </tr>
+ <tr>
+  <td width="700">The policing division, employed by the FEZES and others for national law enforcement.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+ <tr>
+  <th colspan="2"><b>National Police Conglomerate</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Tranquility through reason.</i></td>
+ </tr>
+ <tr>
+  <td width="700">A subdivision contracted as the de facto national police in Japan.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+ <tr>
+  <th colspan="2"><b></b>Advanced Weapons, Tools & Tactics</th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Tailor built for ending any scenario.</i></td>
+ </tr>
+ <tr>
+  <td width="700">While not exclusive to Orca, they too employ a paramilitary policing division for dangerous situations.</td>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/AWTT.png" width="50"></td>
+ </tr>
+ <tr>
+  <th colspan="2"><b>Orca Contracting Association (OCA)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Fast friendly service without judgement.</i></td>
+ </tr>
+ <tr>
+  <td width="700">A bounty hunting agency created by ORC to outsource some of their dirtier work.</td>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/OCA.png" width="50"></td>
+ </tr>
+</table>
 
 ## **Perseus Group (PRG)**
 
