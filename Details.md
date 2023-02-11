@@ -27,14 +27,14 @@ Forced into a socialist regime under threat of USCI subjugation, it switched wil
 Still following the word of Fidel Castro, but implementing changes, it suffered an economic boom in 2061 after joining the USCI, making its current GDP compete with that of New Zealand.
 ## **South America**
 ### **Venezuela**
-Having warm relations with both IPSEINO and USCI, it is a center of vice and corruption, breeding grounds for schemes, power plays, and shady deals.
+Having warm relations with both IWO and USCI, it is a center of vice and corruption, breeding grounds for schemes, power plays, and shady deals.
 ### **Falkland Islands**
 With the start of the British Civil War, most of the Royal Navy under the command of Adrian Cabhlach deserted to the Falkland Isles and set up base there, improving infrastructure and setting up defensive positions.
 
 Later when the civil war escalated into full on guerilla warfare Adrian declared himself the first Captain of Homebase Falkland, assuming control as a sort of dictator. Now the Royal Navy preys on illegal shipping to maintain their base and fleet with the pillaged money.
 ## **Europe**
 ### **Germany**
-Germany is a profitable capitalist land with local businesses as well as major corporations. Leader of the International Private Sector Economics Investment Nongovernmental Organization.
+Germany is a profitable capitalist land with local businesses as well as major corporations. Leader of the Internationale Wirtschaftsforum-Organisation.
 #### **Austria**
 It’s an integrated puppet of Germany, annexed during the Africa-European War under promises of military protection.
 ### **Benelux**
@@ -176,7 +176,7 @@ _Securing economic interests with intentions of global prosperity._
 
 Founded by Germany and contested by Japan, it's a collective of all Capitalist countries worldwide. Consists of, but is not limited to Germany, Free Economic Zone of the Eastern Seaboard, Free American Republic, Japan, Swahili, Ethiopian Union, Guinea Economic Zone,  and Poland.
 #### **European Co-Prosperity Zone**
-Part of IPSEINO, more aimed at the economic prosperity of its members. Consists of Germany, Poland, Czechia, Slovakia, Hungary, BEA, Turkey, Ukraine, Russia, Moldova, Ukraine, Volgograd Confederation and CToSWB.
+Part of IWO, more aimed at the economic prosperity of its members. Consists of Germany, Poland, Czechia, Slovakia, Hungary, BEA, Turkey, Ukraine, Russia, Moldova, Ukraine, Volgograd Confederation and CToSWB.
 #### **Balkan Economic Area**
 A tense economic alliance comprised of Albania, Bosnia and Herzegovina, Bulgaria, Croatia, Kosovo, Montenegro, North Macedonia, Romania, Serbia, and Slovenia.
 ### **United Socialist-Communist International**
@@ -235,7 +235,7 @@ Founded in Houston in 2012. Responsible for the Moon Colony in 2030 and later Ma
 ## **Deep Cover Agents**
 ORC Agents that are currently employed but not on duty, living life regularly, sometimes in USCI countries, until called to duty. The name comes from the fact that they are basically on paid vacation, but with a purpose.
 ## **Payrollers**
-Delta Agents that are currently employed but not on duty, living life regularly, sometimes in IPSEINO countries, until called to duty. The name comes from the fact that they are paid without having any duties, except waiting for duty.
+Delta Agents that are currently employed but not on duty, living life regularly, sometimes in IWO countries, until called to duty. The name comes from the fact that they are paid without having any duties, except waiting for duty.
 ## **Golden State Foundation**
 A government organization in the People’s Western Republic assists the poor and homeless with raising their standard of living and obtaining a (better) job.
 ## **Nuclear Family Association**
@@ -355,7 +355,7 @@ The Anti-Corruption Agency of the United Socialist Comintern.
 ### **International Security Agency**
 _Safety without borders._
 
-A unitary police force with jurisdiction in any country of the IPSEINO.
+A unitary police force with jurisdiction in any country of the IWO.
 ### **Octagon**
 _Watching in all ways._
 
