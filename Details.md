@@ -171,8 +171,8 @@ Laying on the border of the Congo Federation and Republic of Chad, it’s a mili
 
 # **Government Organizations**
 ## **The Three**
-### **International Private Sector Economics Investment Nongovernmental Organization**
-_Securing economic interests with intentions of global prosperity.__
+### **Internationale Wirtschaftsforum-Organisation**
+_Securing economic interests with intentions of global prosperity._
 
 Founded by Germany and contested by Japan, it's a collective of all Capitalist countries worldwide. Consists of, but is not limited to Germany, Free Economic Zone of the Eastern Seaboard, Free American Republic, Japan, Swahili, Ethiopian Union, Guinea Economic Zone,  and Poland.
 #### **European Co-Prosperity Zone**
