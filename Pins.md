@@ -144,7 +144,7 @@ Citizen Socialism Clique
 ### **NAU Leaders**
 #### **2064-2068**
 
-##### **ECS Congress:**
+##### **FEZES Congress:**
 
 8 seats - Orca
 
@@ -167,7 +167,7 @@ Evan Lee (IPP) - Industrialization and Armament
 Wallace Haggard (SDL) - Social Democracy
 
 #### **2068-2072**
-##### **ECS Congress:**
+##### **FEZES Congress:**
 
 9 seats - Afterlife
 
@@ -189,7 +189,7 @@ Wallace Haggard (SDL) - Protecting South-Western Border and Further Civil Libert
 
 #### **2072-2076**
 
-##### **ECS Congress:**
+##### **FEZES Congress:**
 
 7 seats - Orca
 
@@ -213,7 +213,7 @@ Henry Gavel (NP) - Cold War Preparations
 
 #### **2076-2080**
 
-##### **ECS Congress:**
+##### **FEZES Congress:**
 
 5 seats - Afterlife
 
