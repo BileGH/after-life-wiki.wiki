@@ -17,7 +17,7 @@ United Socialist Comintern:
 
 0D47A1
 
-IPSEINO:
+IWO:
 
 FFEF43
 
