@@ -458,7 +458,7 @@ _Businesses that rely and profit off war and chaos._
   <td align="center" colspan="2"><i>We stand firm and bite hard.</i></td>
  </tr>
  <tr>
-  <td><img src="logo address" width="50"></td>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/PerceusGroup.png" width="50"></td>
   <td width="700">A managerial front and investment fund for Greek mythology named security firms.</td>
  </tr>
 </table>
@@ -475,7 +475,7 @@ _Businesses that rely and profit off war and chaos._
  <tr>
   <td width="700">A multinational private security firm based in Russia for the paranoid individuals or simply private asset protection.
 </td>
-  <td><img src="logo address" width="50"></td>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/PPS.png" width="50"></td>
  </tr>
  <tr>
   <th colspan="2"><b>Poseidon Maritime Security Firm (PMS)</b></th>
@@ -485,7 +485,7 @@ _Businesses that rely and profit off war and chaos._
  </tr>
  <tr>
   <td width="700">Child company of PPS, it is a multinational private maritime security company specializing in pre-emptive threat neutralization and danger deterrence.</td>
-  <td><img src="logo address" width="50"></td>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/PMS.png" width="50"></td>
  </tr>
  <tr>
   <th colspan="2"><b>Zeus Aerial Security Firm (ZAS)</b></th>
@@ -495,7 +495,7 @@ _Businesses that rely and profit off war and chaos._
  </tr>
  <tr>
   <td width="700">A multinational radar and air defense research and development contractor.</td>
-  <td><img src="logo address" width="50"></td>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/ZAS.png" width="50"></td>
  </tr>
 </table>
 
