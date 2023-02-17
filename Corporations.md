@@ -921,147 +921,308 @@ _Those that make blueprints real._
 
 _Offering intangible services, more than physical products._
 
-## **Healthcare & Harm Prevention Inc. (HHP)**
+<table>
+ <tr>
+  <th colspan="2"><b>Healthcare & Harm Prevention Inc. (HHP)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Your life is in our hands.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">Private healthcare and private security firm based in California later spread worldwide, subsiding governmental healthcare in some countries such as the People’s Western Republic.</td>
+ </tr>
+</table>
 
-_Your life is in our hands._
+<table>
+ <tr>
+  <th colspan="2"><b>National Healthcare Conglomerate</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Wellfare, healthcare and aftercare.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">Subdivision contracted as a national healthcare provider in Japan.</td>
+ </tr>
+</table>
 
-Private healthcare and private security firm based in California later spread worldwide, subsiding governmental healthcare in some countries such as the People’s Western Republic.
+<table>
+ <tr>
+  <th colspan="2"><b>Skip Industries (SKP)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Time travel through anesthesia.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A company based in Nevada specializes in induced comas for those who wish to "skip forward".</td>
+ </tr>
+</table>
 
-## **National Healthcare Conglomerate**
+<table>
+ <tr>
+  <th colspan="2"><b>Reformatory Bureau (REF)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Making society right one by one.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational company specializing in prison detention and reform. Was founded in Chicago, Illinois, but later spread around North America, taking over governmental correctional departments in some States.</td>
+ </tr>
+</table>
+<table>
+ <tr>
+  <th colspan="2"><b>Subdivisions & Subsidiaries</b></th>
+ </tr>
+ <tr>
+  <th colspan="2"><b>National Justice Department</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Fair trial & swift justice.</i></td>
+ </tr>
+ <tr>
+  <td width="700">Subdivision contracted as the Department of Justice in Japan.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+ <tr>
+  <th colspan="2"><b>Gēngzhèng Facilities</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Ceasing faults and improving society.</i></td>
+ </tr>
+ <tr>
+  <td width="700">Subdivision contacted for ‘reeducation’ and ‘naturalization’ of Chinese dissidents.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+</table>
 
-_Wellfare, healthcare and aftercare._
+<table>
+ <tr>
+  <th colspan="2"><b>Aftermath Liquidation LLC (AFTM)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>There’s no such thing as broken beyond repair.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">Company founded in Kentucky, focused on exactly what the name implies, eliminating the aftermath of a disaster, be it man-made or a natural catac</td>
+ </tr>
+</table>
 
-Subdivision contracted as a national healthcare provider in Japan.
+<table>
+ <tr>
+  <th colspan="2"><b>Tolleshaus Inc. (TLSH)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Better than home with a German guarantee.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A child company of EmergOil, a multinational hotel chain.</td>
+ </tr>
+</table>
 
-## **Skip Industries (SKP)**
+<table>
+ <tr>
+  <th colspan="2"><b>Xrime (XRM)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Responsible for making viruses obsolete since 2043</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational computer antivirus software maker.</td>
+ </tr>
+</table>
 
-_Time travel through anesthesia._
+<table>
+ <tr>
+  <th colspan="2"><b>Heidedesign Inc. (HEID)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Make your lawn the best in the neighborhood.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational interior and exterior decoration design corporation based in Cologne, Germany.</td>
+ </tr>
+</table>
 
-A company based in Nevada specializes in induced comas for those who wish to "skip forward".
-
-## **Reformatory Bureau (REF)**
-
-_Making society right one by one._
-
-A multinational company specializing in prison detention and reform. Was founded in Chicago, Illinois, but later spread around North America, taking over governmental correctional departments in some States.
-
-### **National Justice Department**
-
-_Fair trial & swift justice._
-
-Subdivision contracted as the Department of Justice in Japan.
-
-### **Gēngzhèng Facilities**
-
-_Ceasing faults and improving society._
-
-Subdivision contacted for ‘reeducation’ and ‘naturalization’ of Chinese dissidents.
-
-## **Aftermath Liquidation LLC (AFTM)**
-
-_There’s no such thing as broken beyond repair._
-
-Company founded in Kentucky, focused on exactly what the name implies, eliminating the aftermath of a disaster, be it man-made or a natural cataclysm.
-
-## **Tolleshaus Inc. (TLSH)**
-
-_Better than home with a German guarantee._
-
-A child company of EmergOil, a multinational hotel chain.
-
-## **Xrime (XRM)**
-
-_Responsible for making viruses obsolete since 2043_
-
-A multinational computer antivirus software maker.
-
-## **Heidedesign Inc. (HEID)**
-
-_Make your lawn the best in the neighborhood._
-
-A multinational interior and exterior decoration design corporation based in Cologne, Germany.
-
-## **Btec Provider Co. (BTEC)**
-
-_Bringing glory of old to your home._
-
-The last active Internet Service Provider to work globally, based in Switzerland.
+<table>
+ <tr>
+  <th colspan="2"><b>Btec Provider Co. (BTEC)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Bringing glory of old to your home.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">The last active Internet Service Provider to work globally, based in Switzerland.</td>
+ </tr>
+</table>
 
 # **Food Industry**
 
 _Making, preparing or distributing primarily food and other consumables._
 
-## **Fine Dine Corporation (FID)**
+<table>
+ <tr>
+  <th colspan="2"><b>Fine Dine Corporation (FID)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Just like mom’s.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A network of fast-food diners across the European continent, which later spread to Asia and America.</td>
+ </tr>
+</table>
 
-_Just like mom’s._
+<table>
+ <tr>
+  <th colspan="2"><b>Adult Syrup International (ASI)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Grownups like syrup too.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational brewery focused on strong drinks based in Canada.</td>
+ </tr>
+</table>
 
-A network of fast-food diners across the European continent, which later spread to Asia and America.
+<table>
+ <tr>
+  <th colspan="2"><b>Skipper Seafood (SKF)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Freshly caught, freshly delivered</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">Based in Scotland, but administered from Germany, they specialize in large-scale fishing in the North sea.
+</td>
+ </tr>
+</table>
 
-## **Adult Syrup International (ASI)**
+<table>
+ <tr>
+  <th colspan="2"><b>Dave's Dairy Inc. (DVDA)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Mustache licking good.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational producer of dairy products and exports them worldwide. Based in Canada.</td>
+ </tr>
+</table>
 
-_Grownups like syrup too._
+<table>
+ <tr>
+  <th colspan="2"><b>Jerrymeister Inc. (JRMS)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Smooth out the jagged lines.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational brewery based in Germany specializing in light alcohol.</td>
+ </tr>
+</table>
 
-A multinational brewery focused on strong drinks based in Canada.
+<table>
+ <tr>
+  <th colspan="2"><b>Highland Roads (HRD)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Spring to cork.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">Administered by a Japanese trust fund, but based mainly in Scotland, they produce fine scotches, which then earn a place in every drinks cabinet and the more high-end bars top shelves.</td>
+ </tr>
+</table>
 
-## **Skipper Seafood (SKF)**
+<table>
+ <tr>
+  <th colspan="2"><b>Food Division Inc. (FDDV)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Vegetables in a line!</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A Nebraska instant food company specializing in military themes, such as IFPs.</td>
+ </tr>
+</table>
 
-_Freshly caught, freshly delivered_
+<table>
+ <tr>
+  <th colspan="2"><b>Siberian Force Inc. (SIBS)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Slaughtered, processed, and packed with love.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A Siberian Republic foods company, specializing in meat products such as Vechina.</td>
+ </tr>
+</table>
 
-Based in Scotland, but administered from Germany, they specialize in large-scale fishing in the North sea.
+<table>
+ <tr>
+  <th colspan="2"><b>Jumms (JMS)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Serving yumms.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational German soft drink company that grew worldwide after the Africa European War.</td>
+ </tr>
+</table>
 
-## **Dave's Dairy Inc. (DVDA)**
+<table>
+ <tr>
+  <th colspan="2"><b>Über Süßigkeiten (UBSG)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Taste in quality.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational German sweets producer.</td>
+ </tr>
+</table>
 
-_Mustache licking good._
+<table>
+ <tr>
+  <th colspan="2"><b>Starshina Distillery (STRS)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Respectfully casual.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A distillery in Novosibirsk, with clients around the globe, excelling in vodka and beer production.</td>
+ </tr>
+</table>
 
-A multinational producer of dairy products and exports them worldwide. Based in Canada.
-
-## **Jerrymeister Inc. (JRMS)**
-
-_Smooth out the jagged lines._
-
-A multinational brewery based in Germany specializing in light alcohol.
-
-## **Highland Roads (HRD)**
-
-_Spring to cork._
-
-Administered by a Japanese trust fund, but based mainly in Scotland, they produce fine scotches, which then earn a place in every drinks cabinet and the more high-end bars top shelves.
-
-## **Food Division Inc. (FDDV)**
-
-_Vegetables in a line!_
-
-A Nebraska instant food company specializing in military themes, such as IFPs.
-
-## **Siberian Force Inc. (SIBS)**
-
-_Slaughtered, processed, and packed with love._
-
-A Siberian Republic foods company, specializing in meat products such as Vechina.
-
-## **Jumms (JMS)**
-
-_Serving yumms._
-
-A multinational German soft drink company that grew worldwide after the Africa European War.
-
-## **Über Süßigkeiten (UBSG)**
-
-_Taste in quality._
-
-A multinational German sweets producer.
-
-## **Starshina Distillery (STRS)**
-
-_Respectfully casual._
-
-A distillery in Novosibirsk, with clients around the globe, excelling in vodka and beer production.
-
-## **Waffle Corp. (WAFL)**
-
-_Easy to make, easy to bake._
-
-A Free American Republic sweets producer, previously based in Florida.
+<table>
+ <tr>
+  <th colspan="2"><b>Waffle Corp. (WAFL)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Easy to make, easy to bake.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A Free American Republic sweets producer, previously based in Florida.</td>
+ </tr>
+</table>
 
 # **Production**
 
