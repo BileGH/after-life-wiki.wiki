@@ -1007,7 +1007,7 @@ _Offering intangible services, more than physical products._
  </tr>
  <tr>
   <td><img src="logo address" width="50"></td>
-  <td width="700">Company founded in Kentucky, focused on exactly what the name implies, eliminating the aftermath of a disaster, be it man-made or a natural catac</td>
+  <td width="700">Company founded in Texas, focused on exactly what the name implies, eliminating the aftermath of disaster, be it man-made or a natural cataclysm.</td>
  </tr>
 </table>
 
@@ -1430,45 +1430,90 @@ Based in Connecticut, was slightly reformed after the Fifty-One States War.</th>
  </tr>
 </table>
 
-## **Highwaymen Motor Company (HMC)**
+<table>
+ <tr>
+  <th colspan="2"><b>Highwaymen Motor Company (HMC)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Classics reincarnated.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational auto concern focused on power and style, producing mostly trucks and muscle cars. Based in Dallas, Texas.</td>
+ </tr>
+</table>
 
-_Classics reincarnated._
+<table>
+ <tr>
+  <th colspan="2"><b>Harrison & Co (HNCO)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Built Harrison tough.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">Used to be a major shipping company in South Carolina, but later evolved into a truck design and later manufacturing company.</td>
+ </tr>
+</table>
 
-A multinational auto concern focused on power and style, producing mostly trucks and muscle cars. Based in Dallas, Texas.
 
-## **Harrison & Co (HNCO)**
+<table>
+ <tr>
+  <th colspan="2"><b>Kama Automotive Group (KAM)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Drive through the mud with style.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational automobile manufacturer based in Volgograd Confederation primarily focused on off-road vehicles.</td>
+ </tr>
+</table>
 
-_Built Harrison tough._
+<table>
+ <tr>
+  <th colspan="2"><b>Zavod imeni Grigoriya Anatolivicha (ZiGA)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Russian classics in a modern body.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">An automobile manufacturer based in Moscow, focusing on older, blocky designs with modern conveniences.</td>
+ </tr>
+</table>
 
-Used to be a major shipping company in South Carolina, but later evolved into a truck design and later manufacturing company.
+<table>
+ <tr>
+  <th colspan="2"><b>Charleston General Manufacturing Inc. (CGM)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Reliability proved by years.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">An all-fields vehicle manufacturing corporation based in South Carolina, focusing on all vehicles apart from automobiles.</td>
+ </tr>
+</table>
 
-## **Kama Automotive Group (KAM)**
-
-_Drive through the mud with style._
-
-A multinational automobile manufacturer based in Volgograd Confederation primarily focused on off-road vehicles.
-
-## **Zavod imeni Grigoriya Anatolivicha (ZiGA)**
-
-_Russian classics in a modern body._
-
-An automobile manufacturer based in Moscow, focusing on older, blocky designs with modern conveniences.
-
-## **Charleston General Manufacturing Inc. (CGM)**
-
-_Reliability proved by years._
-
-An all-fields vehicle manufacturing corporation based in South Carolina, focusing on all vehicles apart from automobiles.
 
 # **Media**
 
 _Offer only entertainment or propaganda._
 
-## **Nikiya (NKY)**
+<table>
+ <tr>
+  <th colspan="2"><b>Nikiya (NKY)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Terrifying what laughter can do.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">An entertainment product giant, based in Japan. Most famous for "Nikiya 24/7" TV Channel and their Nikiu gaming console.</td>
+ </tr>
+</table>
 
-_Terrifying what laughter can do._
-
-An entertainment product giant, based in Japan. Most famous for "Nikiya 24/7" TV Channel and their Nikiu gaming console.
 
 ## **Lonesome Digital (LONS)**
 
