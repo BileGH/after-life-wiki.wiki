@@ -512,66 +512,114 @@ _Businesses that rely and profit off war and chaos._
  </tr>
 </table>
 
-
-## **North African Investment Endowment (NAIE)**
-
-_“Truth is the first victim of war.”_
-
-A front managerial corporation for NMF Private Military Companies.
-
-### **Little Red Men Group (LRMG)**
-
-_Polite people._
-
-Pre-dating the NAIE and NMF by around a decade, it was a multinational private military company based in Australia.
-
-### **Soldats Internationaux (SI)**
-
-_Par la douleur et la misère._
-
-A multinational private military company based in France.
-
-### **Grund zur Ehre (GZE)**
-
-_No money will defeat a noble cause._
-
-A multinational private military company based in Germany.
-
-### **Army of the Rising Sun (NTNG)**
-
-_War is eternal, be prepared or be crushed._
-
-A multinational private military company based in Japan.
-
-### **Comandante del Diavolo Consulting (CDD)**
-
-_Kill em all, let journalists sort them out._
-
-A controversial private military company based in Italy.
-
-### **Sunsabiches Incorporated (SOB)**
-
-_“It is well that war is so terrible, or we should grow too fond of it.”_
-
-A contentious Free American Republic private military company.
-
-### **Amadeus Group (AMAG)**
-
-_Symphony of Security._
-
-An Austrian private military company specializing in offshore protection.
-
-### **Red Night Group (RNG)**
-
-_Your last night._
-
-A now state incorporated private military company, previously based in the Siberian Union, now acting as the state special operations division.
-
-### **Ehrenwerte Schweizergarde (ESG)**
-
-_Serving blessed by honor._
-
-A Swiss private military company, used mostly for ceremonial purposes.
+<table>
+ <tr>
+  <th colspan="2"><b>North African Investment Endowment (NAIE)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>“Truth is the first victim of war.”</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A front managerial corporation for NMF Private Military Companies.
+</td>
+ </tr>
+</table>
+<table>
+ <tr>
+  <th colspan="2"><b>Subdivisions & Subsidiaries</b></th>
+ </tr>
+ <tr>
+  <th colspan="2"><b>Little Red Men Group (LRMG)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Polite people.</i></td>
+ </tr>
+ <tr>
+  <td width="700">Pre-dating the NAIE and NMF by around a decade, it was a multinational private military company based in Australia.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+ <tr>
+  <th colspan="2"><b>Soldats Internationaux (SI)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Par la douleur et la misère.</i></td>
+ </tr>
+ <tr>
+  <td width="700">A multinational private military company based in France.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+ <tr>
+  <th colspan="2"><b>Grund zur Ehre (GZE)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>No money will defeat a noble cause.</i></td>
+ </tr>
+ <tr>
+  <td width="700">A multinational private military company based in Germany.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+ <tr>
+  <th colspan="2"><b>Army of the Rising Sun (NTNG)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>War is eternal, be prepared or be crushed.</i></td>
+ </tr>
+ <tr>
+  <td width="700">A multinational private military company based in Japan.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+ <tr>
+  <th colspan="2"><b>Comandante del Diavolo Consulting (CDD)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Kill em all, let journalists sort them out.</i></td>
+ </tr>
+ <tr>
+  <td width="700">A controversial private military company based in Italy.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+ <tr>
+  <th colspan="2"><b>Sunsabiches Incorporated (SOB)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>“It is well that war is so terrible, or we should grow too fond of it.”</i></td>
+ </tr>
+ <tr>
+  <td width="700">A contentious Free American Republic private military company.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+ <tr>
+  <th colspan="2"><b>Amadeus Group (AMAG)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Symphony of Security.</i></td>
+ </tr>
+ <tr>
+  <td width="700">An Austrian private military company specializing in offshore protection.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+ <tr>
+  <th colspan="2"><b>Red Night Group (RNG)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Your last night.</i></td>
+ </tr>
+ <tr>
+  <td width="700">A now state incorporated private military company, previously based in the Siberian Union, now acting as the state special operations division.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+ <tr>
+  <th colspan="2"><b>Ehrenwerte Schweizergarde (ESG)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Serving blessed by honor.</i></td>
+ </tr>
+ <tr>
+  <td width="700">A Swiss private military company, used mostly for ceremonial purposes.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+</table>
 
 <table>
  <tr>
