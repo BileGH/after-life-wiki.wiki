@@ -1514,54 +1514,109 @@ _Offer only entertainment or propaganda._
  </tr>
 </table>
 
+<table>
+ <tr>
+  <th colspan="2"><b>Lonesome Digital (LONS)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Never alone again.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A digital distribution center of movies, series, and other forms of digital entertainment. Based in Wyoming.</td>
+ </tr>
+</table>
 
-## **Lonesome Digital (LONS)**
+<table>
+ <tr>
+  <th colspan="2"><b>Nouvelles sur l'heure (NOUV)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>News on the hour, every day, every night.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">An independent French news broadcasting channel focused on worldwide events with worldwide audiences.</td>
+ </tr>
+</table>
 
-_Never alone again._
+<table>
+ <tr>
+  <th colspan="2"><b>Local Stories Worldwide (LOKA)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Helping all by helping the few.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A German news network based around the globe, focusing on the problems of the few.</td>
+ </tr>
+</table>
 
-A digital distribution center of movies, series, and other forms of digital entertainment. Based in Wyoming.
+<table>
+ <tr>
+  <th colspan="2"><b>Lumoize Media (LUM)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Cooperation in dialogue.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A now-bankrupt social media platform went broke after the Blight and later refounded into DOU.</td>
+ </tr>
+</table>
 
-## **Nouvelles sur l'heure (NOUV)**
+<table>
+ <tr>
+  <th colspan="2"><b>W Inc. (DOU)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Uniting the opposites.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">The top social media company since Blight, the last company to keep some of the client's privacy and anonymity. Has servers and offices around the world.</td>
+ </tr>
+</table>
 
-_News on the hour, every day, every night._
+<table>
+ <tr>
+  <th colspan="2"><b>The Network (NETW)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Freedom through anonymity.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">The nonprofit organization that is responsible for The Network social media app, which is commonly used by criminals and other illegal syndicates as it is the last truly secure media.</td>
+ </tr>
+</table>
 
-An independent French news broadcasting channel focused on worldwide events with worldwide audiences.
+<table>
+ <tr>
+  <th colspan="2"><b>Heresoft LLC. (HRS)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Beyond imagination.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">The biggest video game publisher in the world, founded in New York in 2001. Survived the Blight, Africa - European War, Last Ice Event, and the Second American Civil War. Notorious for poor diversity and high prices.</td>
+ </tr>
+</table>
 
-## **Local Stories Worldwide (LOKA)**
-
-_Helping all by helping the few._
-
-A German news network based around the globe, focusing on the problems of the few.
-
-## **Lumoize Media (LUM)**
-
-_Cooperation in dialogue._
-
-A now-bankrupt social media platform went broke after the Blight and later refounded into DOU.
-
-## **W Inc. (DOU)**
-
-_Uniting the opposites._
-
-The top social media company since Blight, the last company to keep some of the client's privacy and anonymity. Has servers and offices around the world.
-
-## **The Network (NETW)**
-
-_Freedom through anonymity._
-
-The nonprofit organization that is responsible for The Network social media app, which is commonly used by criminals and other illegal syndicates as it is the last truly secure media.
-
-## **Heresoft LLC. (HRS)**
-
-_Beyond imagination._
-
-The biggest video game publisher in the world, founded in New York in 2001. Survived the Blight, Africa - European War, Last Ice Event, and the Second American Civil War. Notorious for poor diversity and high prices.
-
-## **Vintage 307 Group (VINT)**
-
-_Vanity in Vintage._
-
-The last consistent and unbiased video game magazine on the market with a niche, but loyal following.
+<table>
+ <tr>
+  <th colspan="2"><b>Vintage 307 Group (VINT)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Vanity in Vintage.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">The last consistent and unbiased video game magazine on the market with a niche, but loyal following.</td>
+ </tr>
+</table>
 
 # **Research**
 
@@ -1571,79 +1626,170 @@ _Contributing with science and research._
 
 _Research of non organic materials._
 
-### **Sternbrücke Inc. (STR)**
+<table>
+ <tr>
+  <th colspan="2"><b>Sternbrücke Inc. (STR)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Limited only by imagination.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A space travel and colony company,  responsible for many martian colonies and 6 satellites. Absorbed ICM after the Second American Civil War and became a monopoly on space travel, until the founding of COVE.
+</td>
+ </tr>
+</table>
 
-_Limited only by imagination._
+<table>
+ <tr>
+  <th colspan="2"><b>Amex Dynamics (AMEX)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Strong is not enough.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A research company specializing in exoskeletons and implants. Based in South Africa.</td>
+ </tr>
+</table>
 
-A space travel and colony company,  responsible for many martian colonies and 6 satellites. Absorbed ICM after the Second American Civil War and became a monopoly on space travel, until the founding of COVE.
-
-### **Amex Dynamics (AMEX)**
-
-_Strong is not enough._
-
-A research company specializing in exoskeletons and implants. Based in South Africa.
-
-### **Covelo Universal Inc. (COVE)**
-
-_Ad Astra per Aspera._
-
-Space travel company based in Covelo, California. Funded by the Government as a counter to the German Sternbrücke. Assists Martian Colonies via trade and arms sales.
+<table>
+ <tr>
+  <th colspan="2"><b>Covelo Universal Inc. (COVE)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Ad Astra per Aspera.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">Space travel company based in Covelo, California. Funded by the Government as a counter to the German Sternbrücke. Assists Martian Colonies via trade and arms sales.</td>
+ </tr>
+</table>
 
 ## **Organic**
 
 _Research of organic, living materials._
 
-### **Afterlife Industries (AI)**
+<table>
+ <tr>
+  <th colspan="2"><b>Afterlife Industries (AI)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Life beyond.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">The leading multinational corporation in the field of bionics, robotics, synthetics, and artificial intelligence.</td>
+ </tr>
+</table>
 
-_Life beyond._
+<table>
+ <tr>
+  <th colspan="2"><b>GeneTrasen Inc. (GEN)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>The leader in all things genetic.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A company that specialized in genetics and cloning. Went bankrupt after the Last Ice Event.</td>
+ </tr>
+</table>
 
-The leading multinational corporation in the field of bionics, robotics, synthetics, and artificial intelligence.
+<table>
+ <tr>
+  <th colspan="2"><b>Beneficial Virus Foundation (BVF)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Minus on minus equals plus.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">Based in Portland, Oregon, it's a company focused on producing viruses beneficial to humans, such as "Cancer Killer", a virus that does exactly what it's called.</td>
+ </tr>
+</table>
 
-### **GeneTrasen Inc. (GEN)**
+<table>
+ <tr>
+  <th colspan="2"><b>Hornet Group LLC. (HRNT)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Brighten the bitter end.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A German biological research corporation, specializing in vaccines, antidotes, and other beneficial chemical concoctions.</td>
+ </tr>
+</table>
 
-_The leader in all things genetic._
+<table>
+ <tr>
+  <th colspan="2"><b>Brighten Pharmaceutical Corporation (BRG)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Cessante causa, cessat effectus.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational pharmaceutical company founded by Matteo Brighten in Austria before the assimilation.</td>
+ </tr>
+</table>
 
-A company that specialized in genetics and cloning. Went bankrupt after the Last Ice Event.
+<table>
+ <tr>
+  <th colspan="2"><b>Eden's Botanics Development (EDEN)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>All colors of the rainbow.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">The most popular green product supplier in North America, producing, refining, and shipping anything growable, some plants were results of advanced genetics, done in-house. Based in San Francisco, California.</td>
+ </tr>
+</table> 
 
-### **Beneficial Virus Foundation (BVF)**
-
-_Minus on minus equals plus._
-
-Based in Portland, Oregon, it's a company focused on producing viruses beneficial to humans, such as "Cancer Killer", a virus that does exactly what it's called.
-
-### **Hornet Group LLC. (HRNT)**
-
-_Brighten the bitter end._
-
-A German biological research corporation, specializing in vaccines, antidotes, and other beneficial chemical concoctions.
-
-### **Brighten Pharmaceutical Corporation (BRG)**
-
-_Cessante causa, cessat effectus._
-
-A multinational pharmaceutical company founded by Matteo Brighten in Austria before the assimilation.
-
-### **Eden's Botanics Development (EDEN)**
-
-_All colors of the rainbow._
-
-The most popular green product supplier in North America, producing, refining, and shipping anything growable, some plants were results of advanced genetics, done in-house. Based in San Francisco, California.
-
-### **Agrifex Botanics (AGEX)**
-
-_Growing the Future._
-
-A Botanics research initiative based in Mexico City.
+<table>
+ <tr>
+  <th colspan="2"><b>Agrifex Botanics (AGEX)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Growing the Future.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A Botanics research initiative based in Mexico City.</td>
+ </tr>
+</table>
 
 ## **Mixed**
 
 _General research._
 
-### **Inex Research (INEX)**
+<table>
+ <tr>
+  <th colspan="2"><b>Inex Research (INEX)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>That’s cool, I guess.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A controversial research center responsible for the now-defunct General Purpose Robots. Based in California.</td>
+ </tr>
+</table>
 
-_That’s cool, I guess._
-
-A controversial research center responsible for the now-defunct General Purpose Robots. Based in California.
+<table>
+ <tr>
+  <th colspan="2"><b>Eigengrau Research Group (EING)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>No area left gray.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A German research corporation.</td>
+ </tr>
+</table>
 
 ### **Eigengrau Research Group (EING)**
 
