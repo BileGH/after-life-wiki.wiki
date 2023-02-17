@@ -1228,93 +1228,192 @@ _Making, preparing or distributing primarily food and other consumables._
 
 _Creating products on a smaller scale with heart and mind._
 
-## **Woodwork & Forestry Co. (WNF)**
+<table>
+ <tr>
+  <th colspan="2"><b>Woodwork & Forestry Co. (WNF)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Taking good care of Earth since 1968.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">Company based in Germany which specializes in forestry and all connected industries, most wooden products worldwide are made by them.</td>
+ </tr>
+</table>
 
-_Taking good care of Earth since 1968._
+<table>
+ <tr>
+  <th colspan="2"><b>Krinkov & Son (KNS)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Play, destroy, repeat.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational toy production corporation based in Moscow, specializing in Masculine toys such as toy guns, soldier figures, and others.</td>
+ </tr>
+</table>
 
-Company based in Germany which specializes in forestry and all connected industries, most wooden products worldwide are made by them.
+<table>
+ <tr>
+  <th colspan="2"><b>EmergOil (EMRG)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Each voyage needs a light.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">The leading company in oil acquisition, refining, and synthesis, founded in Iran.</td>
+ </tr>
+</table>
 
-## **Krinkov & Son (KNS)**
+<table>
+ <tr>
+  <th colspan="2"><b>Daryl Hygiene Inc. (DAR)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>It's clean only where no one litters.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational personal hygiene products producer based in Georgia.</td>
+ </tr>
+</table>
 
-_Play, destroy, repeat._
+<table>
+ <tr>
+  <th colspan="2"><b>Herr Wilhelm’s Furniture Inc. (HWI)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Style, honor, and longevity.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational German royal furniture producer.</td>
+ </tr>
+</table>
 
-A multinational toy production corporation based in Moscow, specializing in Masculine toys such as toy guns, soldier figures, and others.
+<table>
+ <tr>
+  <th colspan="2"><b>Savon et Produits de Soin Inc. (SPS)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Caring for your skin since 2066.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational beauty and hygienic products developer and producer in France.</td>
+ </tr>
+</table>
 
-## **EmergOil (EMRG)**
+<table>
+ <tr>
+  <th colspan="2"><b>Jolie & June LLC (JOJU)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Topline.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational clothing and accessories manufacturer in France.</td>
+ </tr>
+</table>
 
-_Each voyage needs a light._
+<table>
+ <tr>
+  <th colspan="2"><b>Flann Inc. (FLAN)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Utility in futility</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A Brazilian clothing brand famous for utilitarian features and the practicality of their clothes.</td>
+ </tr>
+</table>
 
-The leading company in oil acquisition, refining, and synthesis, founded in Iran.
+<table>
+ <tr>
+  <th colspan="2"><b>Neft Gas Ind Inc. (NGII)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>More, better, reliable.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A formerly Russian oil and gas acquisition, refining, and synthesizing corporation that is now headquartered in the Ural.</td>
+ </tr>
+</table>
 
-## **Daryl Hygiene Inc. (DAR)**
-
-_It's clean only where no one litters._
-
-A multinational personal hygiene products producer based in Georgia.
-
-## **Herr Wilhelm’s Furniture Inc. (HWI)**
-
-_Style, honor, and longevity._
-
-A multinational German royal furniture producer.
-
-## **Savon et Produits de Soin Inc. (SPS)**
-
-_Caring for your skin since 2066._
-
-A multinational beauty and hygienic products developer and producer in France.
-
-## **Jolie & June LLC (JOJU)**
-
-_Topline._
-
-A multinational clothing and accessories manufacturer in France.
-
-## **Flann Inc. (FLAN)**
-
-_Utility in futility_
-
-A Brazilian clothing brand famous for utilitarian features and the practicality of their clothes.
-
-## **Neft Gas Ind Inc. (NGII)**
-
-_More, better, reliable._
-
-A formerly Russian oil and gas acquisition, refining, and synthesizing corporation that is now headquartered in the Ural.
-
-## **Huileux Inc. (HUIL)**
-
-_Inconsequential before, golden now._
-
-A Canadian oil acquisition, refining, and synthesizing corporation.
+<table>
+ <tr>
+  <th colspan="2"><b>Huileux Inc. (HUIL)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Inconsequential before, golden now.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A Canadian oil acquisition, refining, and synthesizing corporation.</td>
+ </tr>
+</table>
 
 # **Transportation**
 
 _Those that specialize in getting from point A to point B._
 
-## **Naviportan (NAV)**
+<table>
+ <tr>
+  <th colspan="2"><b>Naviportan (NAV)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Faring the sea since 2004</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">The multinational shipping company used by most of the world, based in France.</td>
+ </tr>
+</table>
 
-_Faring the sea since 2004_
+<table>
+ <tr>
+  <th colspan="2"><b>Jeong-Ho Transport (JHR)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Superb service, superb price.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational budget shipping company, relying on undercutting prices to compete with Naviportan. While products may take longer to arrive, or be a little worse for wear, it’s cheap.
+</td>
+ </tr>
+</table>
 
-The multinational shipping company used by most of the world, based in France.
+<table>
+ <tr>
+  <th colspan="2"><b>Cruise O’clock Inc. (CROC)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Around the clock, around the world.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A child company of EmergOil, specializing in international cruises.</td>
+ </tr>
+</table>
 
-## **Jeong-Ho Transport (JHR)**
-
-_Superb service, superb price._
-
-A multinational budget shipping company, relying on undercutting prices to compete with Naviportan. While products may take longer to arrive, or be a little worse for wear, it’s cheap.
-
-## **Cruise O’clock Inc. (CROC)**
-
-_Around the clock, around the world._
-
-A child company of EmergOil, specializing in international cruises.
-
-## **Ariamatter Inc. (ARIM)**
-
-_Traversing the sky since 2034._
-
-A child company of EmergOil, an international airline.
+<table>
+ <tr>
+  <th colspan="2"><b>Ariamatter Inc. (ARIM)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Traversing the sky since 2034.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A child company of EmergOil, an international airline.</td>
+ </tr>
+</table>
 
 <table>
  <tr>
