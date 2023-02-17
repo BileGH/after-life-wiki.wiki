@@ -1634,7 +1634,7 @@ _Research of non organic materials._
   <td align="center" colspan="2"><i>Limited only by imagination.</i></td>
  </tr>
  <tr>
-  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/HHP.png" width="50"></td>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/Sternbrucke.png" width="50"></td>
   <td width="700">A space travel and colony company,  responsible for many martian colonies and 6 satellites. Absorbed ICM after the Second American Civil War and became a monopoly on space travel, until the founding of COVE.
 </td>
  </tr>
