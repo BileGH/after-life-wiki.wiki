@@ -646,8 +646,10 @@ _Businesses that rely and profit off war and chaos._
   <td width="700">The armaments development auxiliary corporation is owned by Sternbrucke. Founded immediately as the Mars Revolution began.</td>
  </tr>
 </table>
-
 <table>
+ <tr>
+  <th colspan="2"><b>Subdivisions & Subsidiaries</b></th>
+ </tr>
  <tr>
   <th colspan="2"><b>Rapid Boarding & Landing Incursion Party</b></th>
  </tr>
@@ -655,8 +657,8 @@ _Businesses that rely and profit off war and chaos._
   <td align="center" colspan="2"><i>For Your Safety We Fight.</i></td>
  </tr>
  <tr>
-  <td><img src="logo address" width="50"></td>
   <td width="700">Nicknamed Blip, it is a heavily armored division of Orca personnel equipped with HDIA sets and utilizing CTE Boarding Vessels. Employed for subjugation of Mars.</td>
+  <td><img src="logo address" width="50"></td>
  </tr>
 </table>
 
@@ -677,29 +679,69 @@ _Businesses that rely and profit off war and chaos._
 
 _Self explanatory._
 
-## **Cannae Firearms (CAN)**
+<table>
+ <tr>
+  <th colspan="2"><b>Cannae Firearms (CAN)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Red hot American steel going at the speed of sound.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">Make cheap firearms, commonly including high calibers and easy maintenance, with few moving parts.</td>
+ </tr>
+</table>
 
-_Red hot American steel going at the speed of sound._
+<table>
+ <tr>
+  <th colspan="2"><b>Grim Arms (GRM)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>No room for chance.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">Major overkill weapons producers such as artillery, rocket launchers, and missiles. Based in United Bosporus.</td>
+ </tr>
+</table>
 
-Make cheap firearms, commonly including high calibers and easy maintenance, with few moving parts.
+<table>
+ <tr>
+  <th colspan="2"><b>Staten Weapons (STT)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Hardened, proven, trusted.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational British firearms company. Known for making cheap weaponry, with easy maintenance and accurate fire.</td>
+ </tr>
+</table>
+<table>
+ <tr>
+  <th colspan="2"><b>Radel Inc. (RAD)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Enforcing law since 2009.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational company focused on the making of products of peace and supplies for law enforcement around the world. Famous for patenting the SEPL design.</td>
+ </tr>
+</table>
 
-## **Grim Arms (GRM)**
-
-_No room for chance._
-
-Major overkill weapons producers such as artillery, rocket launchers, and missiles. Based in United Bosporus.
-
-## **Staten Weapons (STT)**
-
-_Hardened, proven, trusted._
-
-A multinational British firearms company. Known for making cheap weaponry, with easy maintenance and accurate fire.
-
-## **Radel Inc. (RAD)**
-
-_Enforcing law since 2009._
-
-A multinational company focused on the making of products of peace and supplies for law enforcement around the world. Famous for patenting the SEPL design.
+<table>
+ <tr>
+  <th colspan="2"><b>Loire Armaments Inc. (LIF)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i></i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700"></td>
+ </tr>
+</table>
 
 ## **Loire Armaments Inc. (LIF)**
 
