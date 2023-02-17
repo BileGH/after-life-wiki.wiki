@@ -449,6 +449,8 @@ _Businesses that rely and profit off war and chaos._
   <td width="700">A bounty hunting agency created by ORC to outsource some of their dirtier work.</td>
   <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/OCA.png" width="50"></td>
  </tr>
+
+<table>
  <tr>
   <th colspan="2"><b>Perseus Group (PRG)</b></th>
  </tr>
@@ -456,8 +458,13 @@ _Businesses that rely and profit off war and chaos._
   <td align="center" colspan="2"><i>We stand firm and bite hard.</i></td>
  </tr>
  <tr>
-  <td width="700">A managerial front and investment fund for Greek mythology named security firms.</td>
   <td><img src="logo address" width="50"></td>
+  <td width="700">A managerial front and investment fund for Greek mythology named security firms.</td>
+ </tr>
+</table>
+<table>
+ <tr>
+  <th colspan="2"><b>Subdivisions & Subsidiaries</b></th>
  </tr>
  <tr>
   <th colspan="2"><b>Prometheus Private Security Firm (PPS)</b></th>
