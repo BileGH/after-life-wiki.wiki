@@ -634,17 +634,31 @@ _Businesses that rely and profit off war and chaos._
  </tr>
 </table>
 
-## **Sternspur International (STS)**
+<table>
+ <tr>
+  <th colspan="2"><b>Sternspur International (STS)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Stars are inhospitable and so are we.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">The armaments development auxiliary corporation is owned by Sternbrucke. Founded immediately as the Mars Revolution began.</td>
+ </tr>
+</table>
 
-_Stars are inhospitable and so are we._
-
-The armaments development auxiliary corporation is owned by Sternbrucke. Founded immediately as the Mars Revolution began.
-
-### **Rapid Boarding & Landing Incursion Party**
-
-_For Your Safety We Fight._
-
-Nicknamed Blip, it is a heavily armored division of Orca personnel equipped with HDIA sets and utilizing CTE Boarding Vessels. Employed for subjugation of Mars.
+<table>
+ <tr>
+  <th colspan="2"><b>Rapid Boarding & Landing Incursion Party</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>For Your Safety We Fight.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">Nicknamed Blip, it is a heavily armored division of Orca personnel equipped with HDIA sets and utilizing CTE Boarding Vessels. Employed for subjugation of Mars.</td>
+ </tr>
+</table>
 
 <table>
  <tr>
