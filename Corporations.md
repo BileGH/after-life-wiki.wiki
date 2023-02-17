@@ -1791,8 +1791,3 @@ _General research._
  </tr>
 </table>
 
-### **Eigengrau Research Group (EING)**
-
-_No area left gray._
-
-A German research corporation.
