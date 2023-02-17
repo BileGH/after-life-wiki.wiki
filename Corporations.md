@@ -450,12 +450,18 @@ _Businesses that rely and profit off war and chaos._
   <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/OCA.png" width="50"></td>
  </tr>
 </table>
-
-## **Perseus Group (PRG)**
-
-_We stand firm and bite hard._
-
-A managerial front and investment fund for Greek mythology named security firms.
+</table>
+ <tr>
+  <th colspan="2"><b>Perseus Group (PRG)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>We stand firm and bite hard.</i></td>
+ </tr>
+ <tr>
+  <td width="700">A managerial front and investment fund for Greek mythology named security firms.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+</table>
 
 ### **Prometheus Private Security Firm (PPS)**
 
