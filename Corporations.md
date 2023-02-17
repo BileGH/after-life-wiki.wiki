@@ -735,101 +735,187 @@ _Self explanatory._
   <th colspan="2"><b>Loire Armaments Inc. (LIF)</b></th>
  </tr>
  <tr>
-  <td align="center" colspan="2"><i></i></td>
+  <td align="center" colspan="2"><i>Modernizing combat since 2056.</i></td>
  </tr>
  <tr>
   <td><img src="logo address" width="50"></td>
-  <td width="700"></td>
+  <td width="700">A multinational French armaments manufacturer, founded by an Africa-European war veteran frustrated with low-quality weapons issued to them.</td>
+ </tr>
+</table>
+<table>
+ <tr>
+  <th colspan="2"><b>Mikhail Zernov Inc. (MKZ)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Versatile, practical, deadly.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A notorious weapon manufacturing corporation, composed mostly of CSTO designers and engineers, working closely with Chinese authorities. Based in Russia, or what’s left of it.</td>
  </tr>
 </table>
 
-## **Loire Armaments Inc. (LIF)**
+<table>
+ <tr>
+  <th colspan="2"><b>Arma de Fuego Inc. (ADF)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>De Conquistadores a Emprendedores.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational Iberian gun manufacturing corporation founded in 1723 and is active to this day. Specializes in high accuracy, high damage, high recoil weapons.</td>
+ </tr>
+</table>
+ 
+<table>
+ <tr>
+  <th colspan="2"><b>Hansacratic Feuerarme (HNS)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Power through efficiency.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational German company, based in Hamburg and the surrounding area. They make high-quality weaponry, with compact weaponry known for accurate fire and easily controlled recoil.</td>
+ </tr>
+</table>
 
-_Modernizing combat since 2056._
+<table>
+ <tr>
+  <th colspan="2"><b>Lancaster Sporting Arms (LSA)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Handcrafted from handpicked materials to kill.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational company specialized in the production of high-class firearms, used by the upper classes and rich for hunting and home defense based in Connecticut.</td>
+ </tr>
+</table>
 
-A multinational French armaments manufacturer, founded by an Africa-European war veteran frustrated with low-quality weapons issued to them.
+<table>
+ <tr>
+  <th colspan="2"><b>Hokkaido Armaments Inc. (HKAR)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Honor and confidence.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational Japanese firearm manufacturer, famous for reliability and accuracy.</td>
+ </tr>
+</table>
 
-## **Mikhail Zernov Inc. (MKZ)**
-
-_Versatile, practical, deadly._
-
-A notorious weapon manufacturing corporation, composed mostly of CSTO designers and engineers, working closely with Chinese authorities. Based in Russia, or what’s left of it.
-
-## **Arma de Fuego Inc. (ADF)**
-
-_De Conquistadores a Emprendedores._
-
-A multinational Iberian gun manufacturing corporation founded in 1723 and is active to this day. Specializes in high accuracy, high damage, high recoil weapons.
-
-## **Hansacratic Feuerarme (HNS)**
-
-_Power through efficiency._
-
-A multinational German company, based in Hamburg and the surrounding area. They make high-quality weaponry, with compact weaponry known for accurate fire and easily controlled recoil.
-
-## **Lancaster Sporting Arms (LSA)**
-
-_Handcrafted from handpicked materials to kill._
-
-A multinational company specialized in the production of high-class firearms, used by the upper classes and rich for hunting and home defense based in Connecticut. 
-
-## **Hokkaido Armaments Inc. (HKAR)**
-
-_Honor and confidence._
-
-A multinational Japanese firearm manufacturer, famous for reliability and accuracy.
-
-## **Buck & Co. (BUCK)**
-
-_Slugs, flechette and more._
-
-A multinational Canadian firearm manufacturer, focusing on shotgun designs and modifications.
+<table>
+ <tr>
+  <th colspan="2"><b>Buck & Co. (BUCK)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Slugs, flechette and more.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational Canadian firearm manufacturer, focusing on shotgun designs and modifications.</td>
+ </tr>
+</table>
 
 # **Engineering & Construction**
 
 _Those that make blueprints real._
 
-## **Foreman & Co (FNC)**
+<table>
+ <tr>
+  <th colspan="2"><b>Foreman & Co (FNC)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Building and maintaining America since 1927.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational engineering company. Founded by Jack Foreman in Luckenbach, Texas.</td>
+ </tr>
+</table>
+<table>
+ <tr>
+  <th colspan="2"><b>Subdivisions & Subsidiaries</b></th>
+ </tr>
+ <tr>
+  <th colspan="2"><b>Foreman Co. (FMC)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>From the lands to the people.</i></td>
+ </tr>
+ <tr>
+  <td width="700">A multinational mining company, opened by Jack Foreman in 1936 as a second cashflow.</td>
+  <td><img src="logo address" width="50"></td>
+ </tr>
+</table>
 
-_Building and maintaining America since 1927._
+<table>
+ <tr>
+  <th colspan="2"><b>Machining & Gas Enterprise (MGE)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Water on tap and gas on time.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A Khabarovsk Multinational plumbing and heating engineering corporation.</td>
+ </tr>
+</table>
 
-A multinational engineering company. Founded by Jack Foreman in Luckenbach, Texas.
+<table>
+ <tr>
+  <th colspan="2"><b>Precision Engineering Co. (PENG)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Down to a micrometer.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A precision engineering and manufacturing corporation creating infrastructure and blueprints.</td>
+ </tr>
+</table>
 
-### **Foreman Co. (FMC)**
+<table>
+ <tr>
+  <th colspan="2"><b>Kōsha National Contracter (KNC)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Building brick by brick.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">An exclusively Japanese engineering and construction company, founded during the 2065 housing crisis.</td>
+ </tr>
+</table>
 
-_From the lands to the people._
+<table>
+ <tr>
+  <th colspan="2"><b>Paranoia Corporation (PRN)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Your safety is guaranteed.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">The company was founded in Japan after China began its Asian conquest. Specializes in prepper shelters, supplies, and other security means, such as cameras, biometric scanners, and laser grids.</td>
+ </tr>
+</table>
 
-A multinational mining company, opened by Jack Foreman in 1936 as a second cashflow.
-
-## **Machining & Gas Enterprise (MGE)**
-
-_Water on tap and gas on time._
-
-A Khabarovsk Multinational plumbing and heating engineering corporation.
-
-## **Precision Engineering Co. (PENG)**
-
-_Down to a micrometer._
-
-A precision engineering and manufacturing corporation creating infrastructure and blueprints.
-
-## **Kōsha National Contracter (KNC)**
-
-_Building brick by brick._
-
-An exclusively Japanese engineering and construction company, founded during the 2065 housing crisis.
-
-## **Paranoia Corporation (PRN)**
-
-_Your safety is guaranteed._
-
-The company was founded in Japan after China began its Asian conquest. Specializes in prepper shelters, supplies, and other security means, such as cameras, biometric scanners, and laser grids.
-
-## **NiCoFe Mining Corporation (NCFM)**
-
-_Extract, exploit, expand._
-
-A multinational mining corporation founded in South Africa, later moving headquarters to Swahili.
+<table>
+ <tr>
+  <th colspan="2"><b>NiCoFe Mining Corporation (NCFM)</b></th>
+ </tr>
+ <tr>
+  <td align="center" colspan="2"><i>Extract, exploit, expand.</i></td>
+ </tr>
+ <tr>
+  <td><img src="logo address" width="50"></td>
+  <td width="700">A multinational mining corporation founded in South Africa, later moving headquarters to Swahili.</td>
+ </tr>
+</table>
 
 # **Service**
 
