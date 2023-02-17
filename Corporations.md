@@ -929,7 +929,7 @@ _Offering intangible services, more than physical products._
   <td align="center" colspan="2"><i>Your life is in our hands.</i></td>
  </tr>
  <tr>
-  <td><img src="logo address" width="50"></td>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/HHP.png" width="50"></td>
   <td width="700">Private healthcare and private security firm based in California later spread worldwide, subsiding governmental healthcare in some countries such as the People’s Western Republic.</td>
  </tr>
 </table>
@@ -1634,7 +1634,7 @@ _Research of non organic materials._
   <td align="center" colspan="2"><i>Limited only by imagination.</i></td>
  </tr>
  <tr>
-  <td><img src="logo address" width="50"></td>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/HHP.png" width="50"></td>
   <td width="700">A space travel and colony company,  responsible for many martian colonies and 6 satellites. Absorbed ICM after the Second American Civil War and became a monopoly on space travel, until the founding of COVE.
 </td>
  </tr>
@@ -1678,7 +1678,7 @@ _Research of organic, living materials._
   <td align="center" colspan="2"><i>Life beyond.</i></td>
  </tr>
  <tr>
-  <td><img src="logo address" width="50"></td>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/Afterlife%20Industries.png" width="50"></td>
   <td width="700">The leading multinational corporation in the field of bionics, robotics, synthetics, and artificial intelligence.</td>
  </tr>
 </table>
