@@ -2,7 +2,8 @@
 #### **Official Documents:**  
 [Armory](https://github.com/BileGH/after-life-wiki/wiki/Armory)  
 [Corporations](https://github.com/BileGH/after-life-wiki/wiki/Corporations)  
-[Details](https://github.com/BileGH/after-life-wiki/wiki/Details)  
+[Governments](https://github.com/BileGH/after-life-wiki/wiki/Governments)  
+[Organizations](https://github.com/BileGH/after-life-wiki/wiki/Organizations)  
 [History](https://github.com/BileGH/after-life-wiki/wiki/History)  
 [Pins](https://github.com/BileGH/after-life-wiki/wiki/Pins)  
 [Tale Hub](https://github.com/BileGH/after-life-wiki/wiki/Tale-Hub)
