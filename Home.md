@@ -13,7 +13,8 @@ With After Life, we're taking the approach of "Every Choice Canon", meaning that
 
 [Armory](https://github.com/BileGH/after-life-wiki/wiki/Armory) - Contains the weapons and devices.  
 [Corporations](https://github.com/BileGH/after-life-wiki/wiki/Corporations) - Contains all notable corporations.  
-[Details](https://github.com/BileGH/after-life-wiki/wiki/Details) - Contains information about organizations and governments.  
+[Governments](https://github.com/BileGH/after-life-wiki/wiki/Governments) - A list of recognized and unrecognized world governments.  
+[Organizations](https://github.com/BileGH/after-life-wiki/wiki/Organizations) - Lists organization, legal and not.  
 [History](https://github.com/BileGH/after-life-wiki/wiki/History) - Details world events.  
 [Pins](https://github.com/BileGH/after-life-wiki/wiki/Pins) - Contains miscellaneous information that doesn't fit in other documents.  
 [Tale Hub](https://github.com/BileGH/after-life-wiki/wiki/Tale-Hub) - Lists tales written within After Life.
