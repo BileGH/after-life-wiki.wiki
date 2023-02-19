@@ -1,4 +1,4 @@
-_This document is constantly in the works, content may be added, changed, or removed at will as we craft the best experience possible._
+_This document is constantly in the works, content may be added, changed, or removed at will as we craft the best experience possible._  
 ![World Map](https://github.com/BileGH/after-life-wiki/blob/main/Maps/World/global_map.png)
 # **Governments**
 ## **Americas**
