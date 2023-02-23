@@ -104,6 +104,9 @@ Reformist American movement, that believes that the outline laid by the Founding
 ## **TTT Association**
 _Business beyond paper._
 
+## **Cartel de Sangre Rosa**
+A ruthless yet mannered crime syndicate operating across the Americas, most prominent in the Free American Republic, Panama and Colombia. They mostly engage in white collar crime and trafficking.
+
 A highly powerful Irish mafia organization that lasted from the Second World War.
 ## **Nelson Army**
 _From hell with love._
