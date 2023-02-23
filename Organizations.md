@@ -101,13 +101,15 @@ Operates in San Francisco, has fallen out with the Izanami Family after “Shiho
 _Return to the drawing board._
 
 Reformist American movement, that believes that the outline laid by the Founding Fathers of 1776 were correct and America has strayed afoul. They treat the constitution as a sacred text and operate mainly in FEZES and FAR.
+
 ## **TTT Association**
 _Business beyond paper._
+
+A highly powerful Irish mafia organization that lasted from the Second World War.
 
 ## **Cartel de Sangre Rosa**
 A ruthless yet mannered crime syndicate operating across the Americas, most prominent in the Free American Republic, Panama and Colombia. They mostly engage in white collar crime and trafficking.
 
-A highly powerful Irish mafia organization that lasted from the Second World War.
 ## **Nelson Army**
 _From hell with love._
 
