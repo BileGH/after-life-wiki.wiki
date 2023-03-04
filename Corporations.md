@@ -9,7 +9,7 @@ _Producing a product on a massive scale without mind or heart._
   <td align="center" colspan="2"><i>Freedom in complexity.</i></th>
  </tr>
  <tr>
-  <td><img src="logo address" width="50"></th>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/GODO.png" width="50"></th>
   <td width="700">A multinational Japanese hardware and software producer. Most of their machines are above complex and require extensive knowledge to operate. Tailor-made for complex systems such as nuclear reactors and spaceships.</th>
  </tr>
 </table>
