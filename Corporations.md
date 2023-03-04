@@ -22,7 +22,7 @@ _Producing a product on a massive scale without mind or heart._
   <td align="center" colspan="2"><i>A cutting edge.</i></th>
  </tr>
  <tr>
-  <td><img src="logo address" width="50"></th>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/OBS.png" width="50"></th>
   <td width="700">A multinational company founded in Lancaster, producing expensive, high-quality computers and cyberware, with a unique circuit design based around coated obsidian conductors.</th>
  </tr>
 </table>
