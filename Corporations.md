@@ -35,7 +35,7 @@ _Producing a product on a massive scale without mind or heart._
   <td align="center" colspan="2"><i>Beeping as intended.</i></th>
  </tr>
  <tr>
-  <td><img src="logo address" width="50"></th>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/ASQ.jpg" width="50"></th>
   <td width="700">Based in Columbia, the producer of most home computers worldwide.</th>
  </tr>
 </table>
