@@ -48,7 +48,7 @@ _Producing a product on a massive scale without mind or heart._
   <td align="center" colspan="2"><i>Your problems, our solutions.</i></th>
  </tr>
  <tr>
-  <td><img src="logo address" width="50"></th>
+  <td><img src="https://github.com/BileGH/after-life-wiki/blob/main/Logos/Corp/TLB.png" width="50"></th>
   <td width="700">The direct competitor of Asqui, producing cheaper, and at times more efficient hardware. Was based in China but later moved to Korea.</th>
  </tr>
 </table>
