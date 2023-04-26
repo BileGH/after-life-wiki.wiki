@@ -1,5 +1,4 @@
-_This document is constantly in the works, content may be added, changed, or removed at will as we craft the best experience possible._
-# Manufacturing 
+**This document has been discontinued, see the current version [here](https://sites.google.com/view/afterlife-industries/encyclopedia/corporations).**# Manufacturing 
 _Producing a product on a massive scale without mind or heart._
 <table>
  <tr>
