@@ -1,3 +1,4 @@
+**This document has been discontinued, see the current version [here](https://sites.google.com/view/afterlife-industries/encyclopedia/details).**
 _Interesting stuff that deserves mention but doesn’t fit with the format of History nor Details._
 ### **Disambiguation**
 
