@@ -11,12 +11,14 @@ With After Life, we're taking the approach of "Every Choice Canon", meaning that
 ###### _If you wish to contribute, please first get acquainted with the [Wiki Rules](https://github.com/BileGH/after-life-wiki/wiki/Wiki-Rules)_
 ## Documents:
 
-[Armory](https://github.com/BileGH/after-life-wiki/wiki/Armory) - Contains the weapons and devices.  
+**These have been discontinued, soon to be deleted. Moved to our [Website](https://sites.google.com/view/afterlife-industries/encyclopedia)**
+
+~~[Armory](https://github.com/BileGH/after-life-wiki/wiki/Armory) - Contains the weapons and devices.  
 [Corporations](https://github.com/BileGH/after-life-wiki/wiki/Corporations) - Contains all notable corporations.  
 [Governments](https://github.com/BileGH/after-life-wiki/wiki/Governments) - A list of recognized and unrecognized world governments.  
 [Organizations](https://github.com/BileGH/after-life-wiki/wiki/Organizations) - Lists organization, legal and not.  
 [History](https://github.com/BileGH/after-life-wiki/wiki/History) - Details world events.  
 [Pins](https://github.com/BileGH/after-life-wiki/wiki/Pins) - Contains miscellaneous information that doesn't fit in other documents.  
-[Tale Hub](https://github.com/BileGH/after-life-wiki/wiki/Tale-Hub) - Lists tales written within After Life.
+[Tale Hub](https://github.com/BileGH/after-life-wiki/wiki/Tale-Hub) - Lists tales written within After Life.~~
 
 _Help the project by making new or improving made pages._
