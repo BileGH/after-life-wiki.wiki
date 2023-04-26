@@ -1,4 +1,4 @@
-_This document is constantly in the works, content may be added, changed, or removed at will as we craft the best experience possible._  
+**This document has been discontinued, see the current version [here](https://sites.google.com/view/afterlife-industries/encyclopedia/states).**
 ![World Map](https://github.com/BileGH/after-life-wiki/blob/main/Maps/World/global_map.png)
 # **Governments**
 ## **Americas**
