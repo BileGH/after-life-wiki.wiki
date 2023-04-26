@@ -1,4 +1,4 @@
-
+**This document has been discontinued, see the current version [here](https://sites.google.com/view/afterlife-industries/encyclopedia/organizations).**
 # **Government Organizations**
 ## **The Three**
 ### **Internationale Wirtschaftsforum-Organisation**
